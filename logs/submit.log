@@ -1,0 +1,984 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T05:02:51+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T05:02:51+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001636 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001636 --output ./derivatives bash './code/run.sh' '.' '001636' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001636/draft/dandiset.yaml?versionId=GmH4M15l3LANeCGVUdeYGjIGpZAgyTcd'"...
+2026-12-13T05:02:51+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001636 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l10003++PreMPTP++Depth23680um++19930123_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l10101++PreMPTP++Depth24200um++19930124_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l10002++PreMPTP++Depth23080um++19930123_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l10001++PreMPTP++Depth25700um++19930123_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l10102++PreMPTP++Depth22000um++19930124_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l10103++PreMPTP++Depth22900um++19930124_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l10603++PreMPTP++Depth22130um++19930313_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l10602++PreMPTP++Depth21820um++19930313_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l10601++PreMPTP++Depth22990um++19930313_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l10501++PreMPTP++Depth24700um++19930312_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l10701++PreMPTP++Depth23030um++19930315_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l10802++PreMPTP++Depth22750um++19930315_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l10902++PreMPTP++Depth22310um++19930316_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11001++PreMPTP++Depth21850um++19930317_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l10901++PreMPTP++Depth22750um++19930316_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11201++PreMPTP++Depth23130um++19930319_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11101++PreMPTP++Depth22000um++19930318_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11202++PreMPTP++Depth21050um++19930319_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11402++PreMPTP++Depth21430um++19930323_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11401++PreMPTP++Depth21130um++19930323_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11501++PreMPTP++Depth21510um++19930324_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11601++PreMPTP++Depth22550um++19930325_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11702++PreMPTP++Depth22000um++19930329_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11603++PreMPTP++Depth21780um++19930325_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11701++PreMPTP++Depth22300um++19930329_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11801++PreMPTP++Depth22770um++19930330_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11802++PreMPTP++Depth21800um++19930330_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11903++PreMPTP++Depth21920um++19930331_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11901++PreMPTP++Depth21870um++19930331_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l11902++PreMPTP++Depth22100um++19930331_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12001++PreMPTP++Depth22520um++19930401_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12002++PreMPTP++Depth22400um++19930401_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12004++PreMPTP++Depth23200um++19930401_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12003++PreMPTP++Depth22800um++19930401_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12101++PreMPTP++Depth23700um++19930402_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12103++PreMPTP++Depth23920um++19930402_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12202++PreMPTP++Depth21400um++19930403_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12203++PreMPTP++Depth22000um++19930403_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12401++PreMPTP++Depth23600um++19930405_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12402++PreMPTP++Depth22700um++19930405_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12501++PreMPTP++Depth23460um++19930406_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12403++PreMPTP++Depth23000um++19930405_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12602++PreMPTP++Depth22330um++19930407_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12701++PostMPTP++Depth23150um++19930612_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l12601++PreMPTP++Depth24000um++19930407_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13003++PostMPTP++Depth22650um++19930626_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13002++PostMPTP++Depth21620um++19930626_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13201++PostMPTP++Depth22660um++19930708_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13103++PostMPTP++Depth23000um++19930627_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13202++PostMPTP++Depth22600um++19930708_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13301++PostMPTP++Depth21790um++19930709_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13401++PostMPTP++Depth22130um++19930709_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13602++PostMPTP++Depth21900um++19930711_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13502++PostMPTP++Depth21120um++19930710_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13501++PostMPTP++Depth21200um++19930710_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13702++PostMPTP++Depth20360um++19930812_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13701++PostMPTP++Depth20560um++19930812_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13901++PostMPTP++Depth22890um++19930817_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13801++PostMPTP++Depth22500um++19930816_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l14001++PostMPTP++Depth22890um++19930830_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l13902++PostMPTP++Depth23870um++19930817_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l14002++PostMPTP++Depth23240um++19930830_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l14101++PostMPTP++Depth23270um++19930831_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l14102++PostMPTP++Depth23130um++19930831_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l14103++PostMPTP++Depth23340um++19930831_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l14501++PostMPTP++Depth22500um++19930903_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l14201++PostMPTP++Depth23260um++19930901_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l14802++PostMPTP++Depth23500um++19930911_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l14801++PostMPTP++Depth22800um++19930911_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l14701++PostMPTP++Depth23670um++19930910_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l14602++PostMPTP++Depth23600um++19930909_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l14601++PostMPTP++Depth23260um++19930909_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l14803++PostMPTP++Depth23800um++19930911_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l14804++PostMPTP++Depth23820um++19930911_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l15601++PostMPTP++Depth22730um++19931119_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l15001++PostMPTP++Depth22240um++19930914_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l15602++PostMPTP++Depth22930um++19931119_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l15701++PostMPTP++Depth22450um++19931121_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l15702++PostMPTP++Depth23600um++19931121_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l15703++PostMPTP++Depth24550um++19931121_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l15801++PostMPTP++Depth23700um++19931122_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l15901++PostMPTP++Depth23800um++19931123_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l16001++PostMPTP++Depth23900um++19931123_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l16102++PostMPTP++Depth23360um++19931125_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l16002++PostMPTP++Depth24070um++19931123_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l16103++PostMPTP++Depth22880um++19931125_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l16101++PostMPTP++Depth23070um++19931125_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l16201++PostMPTP++Depth22950um++19931126_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l16402++PostMPTP++Depth23600um++19931130_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l16301++PostMPTP++Depth23000um++19931129_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l16302++PostMPTP++Depth23400um++19931129_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l16401++PostMPTP++Depth23400um++19931130_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l4701++PreMPTP++Depth22360um++19920806_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l5001++PreMPTP++Depth23360um++19920810_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l16501++PostMPTP++Depth25000um++19931201_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l4702++PreMPTP++Depth23540um++19920806_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l16403++PostMPTP++Depth26400um++19931130_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l5002++PreMPTP++Depth23170um++19920810_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l5101++PreMPTP++Depth23210um++19920811_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l5201++PreMPTP++Depth21710um++19920812_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l5102++PreMPTP++Depth22400um++19920811_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l5401++PreMPTP++Depth22550um++19920813_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l5501++PreMPTP++Depth25310um++19920814_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l5603++PreMPTP++Depth21070um++19920817_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l5502++PreMPTP++Depth24200um++19920814_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l5602++PreMPTP++Depth21020um++19920817_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l5601++PreMPTP++Depth25240um++19920817_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l5701++PreMPTP++Depth21750um++19920818_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l6002++PreMPTP++Depth22120um++19920820_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l6001++PreMPTP++Depth24180um++19920820_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l6003++PreMPTP++Depth22330um++19920820_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l6004++PreMPTP++Depth22680um++19920820_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l6101++PreMPTP++Depth22630um++19920821_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l6702++PreMPTP++Depth21690um++19921004_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l6201++PreMPTP++Depth23000um++19920930_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l6703++PreMPTP++Depth22060um++19921004_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l6102++PreMPTP++Depth22920um++19920821_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l6601++PreMPTP++Depth20680um++19921002_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l7101++PreMPTP++Depth23680um++19921008_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l6801++PreMPTP++Depth23660um++19921005_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l7001++PreMPTP++Depth21780um++19921007_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l6802++PreMPTP++Depth23510um++19921005_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l7102++PreMPTP++Depth22590um++19921008_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l7201++PreMPTP++Depth22710um++19921009_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l7103++PreMPTP++Depth22750um++19921008_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l7401++PreMPTP++Depth24760um++19921012_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l7301++PreMPTP++Depth22660um++19921011_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l7202++PreMPTP++Depth22830um++19921009_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l7501++PreMPTP++Depth25910um++19921013_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l7505++PreMPTP++Depth23470um++19921013_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l7602++PreMPTP++Depth21040um++19921014_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l7601++PreMPTP++Depth25200um++19921014_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l7504++PreMPTP++Depth23240um++19921013_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l8701++PreMPTP++Depth21940um++19921213_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l9001++PreMPTP++Depth23000um++19930113_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l9101++PreMPTP++Depth22920um++19930114_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l7603++PreMPTP++Depth21360um++19921014_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l9002++PreMPTP++Depth21670um++19930113_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l9301++PreMPTP++Depth25100um++19930117_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l9601++PreMPTP++Depth23840um++19930120_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l9204++PreMPTP++Depth24860um++19930116_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l9103++PreMPTP++Depth23710um++19930114_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l9102++PreMPTP++Depth23370um++19930114_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l9802++PreMPTP++Depth22870um++19930121_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l9803++PreMPTP++Depth23390um++19930121_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l9602++PreMPTP++Depth23130um++19930120_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l9901++PreMPTP++Depth23580um++19930122_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Leu/sub-Leu_ses-Leu++l9801++PreMPTP++Depth24000um++19930121_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v0502++PreMPTP++Depth22130um++19990406_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1002++PreMPTP++Depth19800um++19990409_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1001++PreMPTP++Depth19000um++19990409_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1003++PreMPTP++Depth20000um++19990409_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v0601++PreMPTP++Depth19500um++19990407_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1005++PreMPTP++Depth17880um++19990412_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1006++PreMPTP++Depth18770um++19990412_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1004++PreMPTP++Depth20470um++19990409_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1102++PreMPTP++Depth17410um++19990413_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1101++PreMPTP++Depth17900um++19990413_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1103++PreMPTP++Depth18000um++19990413_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1301++PreMPTP++Depth18200um++19990415_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1302++PreMPTP++Depth18770um++19990415_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1304++PreMPTP++Depth19350um++19990415_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1303++PreMPTP++Depth18250um++19990415_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1305++PreMPTP++Depth18430um++19990415_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1401++PreMPTP++Depth22990um++19990511_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1402++PreMPTP++Depth23700um++19990511_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1501++PreMPTP++Depth19700um++19990513_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1403++PreMPTP++Depth23270um++19990512_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1602++PreMPTP++Depth18000um++19990517_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1601++PreMPTP++Depth17800um++19990517_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1702++PreMPTP++Depth17500um++19990518_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1703++PreMPTP++Depth18200um++19990518_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1801++PreMPTP++Depth17900um++19990520_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1802++PreMPTP++Depth18190um++19990520_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1902++PreMPTP++Depth18500um++19990520_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v1901++PreMPTP++Depth18570um++19990520_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2001++PreMPTP++Depth22520um++19990524_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2301++PreMPTP++Depth16780um++19990526_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2401++PreMPTP++Depth22400um++19990526_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2302++PreMPTP++Depth16900um++19990526_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2501++PreMPTP++Depth20670um++19990527_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2601++PreMPTP++Depth18560um++19990601_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2502++PreMPTP++Depth20100um++19990527_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2703++PreMPTP++Depth19880um++19990607_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2701++PreMPTP++Depth19650um++19990607_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2602++PreMPTP++Depth18720um++19990601_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2705++PreMPTP++Depth19720um++19990608_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2704++PreMPTP++Depth19400um++19990608_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2707++PreMPTP++Depth20940um++19990609_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2706++PreMPTP++Depth19980um++19990608_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2801++PreMPTP++Depth18750um++19990610_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2803++PreMPTP++Depth19900um++19990610_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2802++PreMPTP++Depth19600um++19990610_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2804++PreMPTP++Depth19300um++19990611_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2805++PreMPTP++Depth19940um++19990611_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2806++PreMPTP++Depth19800um++19990611_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2807++PreMPTP++Depth18530um++19990616_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2808++PreMPTP++Depth18800um++19990616_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2809++PreMPTP++Depth19100um++19990616_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2810++PreMPTP++Depth18900um++19990617_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2811++PreMPTP++Depth19000um++19990617_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2902++PreMPTP++Depth21000um++19990618_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2901++PreMPTP++Depth20550um++19990618_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2905++PreMPTP++Depth22130um++19990621_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2904++PreMPTP++Depth22110um++19990621_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2903++PreMPTP++Depth21900um++19990618_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2906++PreMPTP++Depth22900um++19990621_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v2907++PreMPTP++Depth22400um++19990621_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3001++PreMPTP++Depth17500um++19990623_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3002++PreMPTP++Depth17800um++19990623_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3003++PreMPTP++Depth18230um++19990623_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3005++PreMPTP++Depth17700um++19990623_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3004++PreMPTP++Depth17600um++19990623_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3006++PreMPTP++Depth18200um++19990623_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3007++PreMPTP++Depth18400um++19990623_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3102++PreMPTP++Depth17600um++19990625_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3101++PreMPTP++Depth17450um++19990625_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3103++PreMPTP++Depth17800um++19990625_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3105++PreMPTP++Depth18200um++19990628_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3104++PreMPTP++Depth18160um++19990625_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3106++PreMPTP++Depth18500um++19990628_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3107++PreMPTP++Depth18100um++19990629_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3109++PreMPTP++Depth18370um++19990629_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3108++PreMPTP++Depth18300um++19990629_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3201++PreMPTP++Depth18020um++19990629_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3202++PreMPTP++Depth19100um++19990630_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3203++PreMPTP++Depth19300um++19990630_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3206++PreMPTP++Depth18970um++19990701_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3207++PreMPTP++Depth19360um++19990701_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3204++PreMPTP++Depth19500um++19990630_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3209++PreMPTP++Depth19400um++19990706_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3208++PreMPTP++Depth19680um++19990701_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3210++PreMPTP++Depth19900um++19990706_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3211++PreMPTP++Depth20400um++19990706_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3213++PreMPTP++Depth18400um++19990707_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3212++PreMPTP++Depth18400um++19990707_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3214++PreMPTP++Depth20370um++19990707_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3215++PreMPTP++Depth19300um++19990708_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3216++PreMPTP++Depth20500um++19990708_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3219++PreMPTP++Depth20850um++19990708_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3218++PreMPTP++Depth20760um++19990708_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3217++PreMPTP++Depth20700um++19990708_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3221++PreMPTP++Depth20570um++19990709_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3220++PreMPTP++Depth20500um++19990709_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3222++PreMPTP++Depth20900um++19990709_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3223++PreMPTP++Depth21150um++19990709_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3224++PreMPTP++Depth20300um++19990712_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3226++PreMPTP++Depth22300um++19990712_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3225++PreMPTP++Depth22000um++19990712_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3229++PreMPTP++Depth22300um++19990713_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3228++PreMPTP++Depth22260um++19990713_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3227++PreMPTP++Depth21570um++19990713_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3301++PreMPTP++Depth17250um++19990714_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3230++PreMPTP++Depth22370um++19990713_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3302++PreMPTP++Depth17360um++19990714_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3401++PreMPTP++Depth17750um++19990715_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3303++PreMPTP++Depth17600um++19990714_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3402++PreMPTP++Depth18280um++19990715_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3403++PreMPTP++Depth18400um++19990715_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3404++PreMPTP++Depth18710um++19990716_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3501++PreMPTP++Depth20460um++19990716_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3405++PreMPTP++Depth18780um++19990716_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3502++PreMPTP++Depth23330um++19990719_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3503++PreMPTP++Depth23230um++19990719_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3506++PreMPTP++Depth23460um++19990719_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3505++PreMPTP++Depth23070um++19990719_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3504++PreMPTP++Depth23420um++19990719_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3601++PreMPTP++Depth18300um++19990728_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3602++PreMPTP++Depth18600um++19990728_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3605++PreMPTP++Depth18650um++19990729_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3604++PreMPTP++Depth17960um++19990729_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3603++PreMPTP++Depth17870um++19990729_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3606++PreMPTP++Depth19420um++19990729_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3607++PreMPTP++Depth19650um++19990729_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3701++PreMPTP++Depth19340um++19990803_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3609++PreMPTP++Depth19860um++19990729_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3608++PreMPTP++Depth19320um++19990729_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3703++PreMPTP++Depth21200um++19990803_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3702++PreMPTP++Depth20330um++19990803_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3705++PreMPTP++Depth19660um++19990803_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3704++PreMPTP++Depth18400um++19990803_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3801++PreMPTP++Depth19900um++19990805_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3802++PreMPTP++Depth20400um++19990805_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3803++PreMPTP++Depth21400um++19990805_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3902++PreMPTP++Depth17780um++19990806_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3901++PreMPTP++Depth18300um++19990806_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3903++PreMPTP++Depth18500um++19990806_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4001++PreMPTP++Depth21300um++19990810_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v3904++PreMPTP++Depth18100um++19990807_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4002++PreMPTP++Depth19400um++19990811_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4003++PreMPTP++Depth19880um++19990811_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4004++PreMPTP++Depth20240um++19990811_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4006++PreMPTP++Depth20500um++19990812_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4005++PreMPTP++Depth20580um++19990811_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4101++PreMPTP++Depth23040um++19990813_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4202++PreMPTP++Depth19500um++19990813_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4201++PreMPTP++Depth17600um++19990813_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4204++PreMPTP++Depth21930um++19990813_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4203++PreMPTP++Depth19400um++19990813_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4205++PreMPTP++Depth20110um++19990816_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4206++PreMPTP++Depth20400um++19990816_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4207++PreMPTP++Depth21500um++19990816_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4302++PostMPTP++Depth18900um++20000113_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4301++PostMPTP++Depth19200um++20000113_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4401++PostMPTP++Depth19100um++20000115_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4402++PostMPTP++Depth19300um++20000115_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4403++PostMPTP++Depth18000um++20000115_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4406++PostMPTP++Depth18300um++20000115_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4407++PostMPTP++Depth18100um++20000115_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4405++PostMPTP++Depth18400um++20000115_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4408++PostMPTP++Depth17960um++20000117_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4409++PostMPTP++Depth18400um++20000117_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4410++PostMPTP++Depth18800um++20000117_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4411++PostMPTP++Depth18000um++20000118_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4412++PostMPTP++Depth19100um++20000118_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4501++PostMPTP++Depth17630um++20000119_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4502++PostMPTP++Depth18380um++20000119_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4503++PostMPTP++Depth18500um++20000120_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4504++PostMPTP++Depth18750um++20000120_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4505++PostMPTP++Depth18900um++20000120_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4506++PostMPTP++Depth19300um++20000120_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4508++PostMPTP++Depth19200um++20000121_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4507++PostMPTP++Depth19180um++20000121_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4509++PostMPTP++Depth20000um++20000121_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4510++PostMPTP++Depth19950um++20000121_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4511++PostMPTP++Depth18450um++20000121_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4512++PostMPTP++Depth19360um++20000121_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4514++PostMPTP++Depth19130um++20000124_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4513++PostMPTP++Depth19480um++20000121_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4515++PostMPTP++Depth19500um++20000124_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4516++PostMPTP++Depth19500um++20000124_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4517++PostMPTP++Depth19860um++20000124_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4518++PostMPTP++Depth19900um++20000124_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4520++PostMPTP++Depth19870um++20000125_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4519++PostMPTP++Depth19110um++20000125_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4521++PostMPTP++Depth20170um++20000125_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4523++PostMPTP++Depth22420um++20000125_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4522++PostMPTP++Depth22200um++20000125_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4524++PostMPTP++Depth19900um++20000126_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4525++PostMPTP++Depth20430um++20000126_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4526++PostMPTP++Depth21110um++20000126_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4527++PostMPTP++Depth21600um++20000126_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4528++PostMPTP++Depth20200um++20000127_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4530++PostMPTP++Depth21580um++20000127_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4529++PostMPTP++Depth20600um++20000127_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4531++PostMPTP++Depth21760um++20000127_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4533++PostMPTP++Depth21660um++20000128_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4532++PostMPTP++Depth21250um++20000128_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4534++PostMPTP++Depth21560um++20000128_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4536++PostMPTP++Depth22550um++20000128_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4535++PostMPTP++Depth21770um++20000128_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4601++PostMPTP++Depth18000um++20000131_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4537++PostMPTP++Depth21520um++20000128_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4603++PostMPTP++Depth18880um++20000131_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4602++PostMPTP++Depth18630um++20000131_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4604++PostMPTP++Depth18400um++20000131_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4605++PostMPTP++Depth18650um++20000201_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4606++PostMPTP++Depth19000um++20000201_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4702++PostMPTP++Depth22900um++20000202_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4704++PostMPTP++Depth23000um++20000202_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4703++PostMPTP++Depth22800um++20000202_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4701++PostMPTP++Depth21100um++20000202_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4802++PostMPTP++Depth17700um++20000203_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4801++PostMPTP++Depth17180um++20000203_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4803++PostMPTP++Depth18000um++20000203_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4805++PostMPTP++Depth18620um++20000203_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4804++PostMPTP++Depth18200um++20000203_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4806++PostMPTP++Depth17700um++20000204_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4807++PostMPTP++Depth18360um++20000204_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4808++PostMPTP++Depth18600um++20000204_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4809++PostMPTP++Depth18740um++20000204_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4810++PostMPTP++Depth18900um++20000204_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4811++PostMPTP++Depth18570um++20000204_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4812++PostMPTP++Depth18900um++20000204_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4813++PostMPTP++Depth18200um++20000207_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4814++PostMPTP++Depth18200um++20000207_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4815++PostMPTP++Depth18800um++20000207_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4901++PostMPTP++Depth17400um++20000207_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4902++PostMPTP++Depth17400um++20000207_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v4903++PostMPTP++Depth21930um++20000207_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5001++PostMPTP++Depth17560um++20000211_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5002++PostMPTP++Depth18500um++20000211_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5003++PostMPTP++Depth18800um++20000211_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5004++PostMPTP++Depth19000um++20000211_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5005++PostMPTP++Depth19150um++20000211_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5006++PostMPTP++Depth19400um++20000211_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5102++PostMPTP++Depth19240um++20000215_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5101++PostMPTP++Depth17600um++20000215_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5103++PostMPTP++Depth18200um++20000216_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5105++PostMPTP++Depth19750um++20000216_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5104++PostMPTP++Depth19140um++20000216_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5106++PostMPTP++Depth19900um++20000216_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5107++PostMPTP++Depth20040um++20000217_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5109++PostMPTP++Depth20600um++20000217_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5108++PostMPTP++Depth19800um++20000217_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5110++PostMPTP++Depth21000um++20000217_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5111++PostMPTP++Depth20860um++20000217_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5112++PostMPTP++Depth19200um++20000218_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5113++PostMPTP++Depth19300um++20000218_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5114++PostMPTP++Depth19880um++20000218_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5115++PostMPTP++Depth20000um++20000218_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5116++PostMPTP++Depth20500um++20000218_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5201++PostMPTP++Depth17700um++20000218_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5202++PostMPTP++Depth17900um++20000221_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5203++PostMPTP++Depth19600um++20000221_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5301++PostMPTP++Depth17800um++20000221_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5302++PostMPTP++Depth17600um++20000221_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5303++PostMPTP++Depth17000um++20000221_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5305++PostMPTP++Depth19500um++20000221_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5304++PostMPTP++Depth17200um++20000221_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5401++PostMPTP++Depth17200um++20000223_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5402++PostMPTP++Depth17700um++20000223_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5403++PostMPTP++Depth17800um++20000223_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5404++PostMPTP++Depth17900um++20000223_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5501++PostMPTP++Depth18980um++20000225_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5502++PostMPTP++Depth20400um++20000225_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5503++PostMPTP++Depth21960um++20000225_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5601++PostMPTP++Depth17270um++20000229_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5602++PostMPTP++Depth17270um++20000229_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5603++PostMPTP++Depth18040um++20000229_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5605++PostMPTP++Depth17000um++20000314_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5604++PostMPTP++Depth17960um++20000229_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5606++PostMPTP++Depth18500um++20000314_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5607++PostMPTP++Depth18110um++20000314_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5608++PostMPTP++Depth18570um++20000314_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5801++PostMPTP++Depth17770um++20000329_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5802++PostMPTP++Depth17600um++20000329_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5803++PostMPTP++Depth17600um++20000330_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5804++PostMPTP++Depth17500um++20000330_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5805++PostMPTP++Depth17700um++20000330_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5806++PostMPTP++Depth17650um++20000330_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5807++PostMPTP++Depth18000um++20000330_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5808++PostMPTP++Depth17700um++20000331_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5809++PostMPTP++Depth17860um++20000331_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5810++PostMPTP++Depth18100um++20000331_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5813++PostMPTP++Depth18500um++20000331_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5815++PostMPTP++Depth18400um++20000403_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5811++PostMPTP++Depth18300um++20000331_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001636/sub-Venus/sub-Venus_ses-Venus++v5814++PostMPTP++Depth18450um++20000331_behavior+ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 439)
+Registered 439 of 439 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001636 (--missing-file-content=stream, -J 8) ===
+2026-12-13 05:02:58,055 [    INFO] Validating 439 files
+2026-12-13 05:03:08,044 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:03:08,739 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:03:08,946 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:03:09,083 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:03:09,114 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:03:09,263 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:03:09,538 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:03:09,583 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:03:09,891 [    INFO] [1/439] sub-Venus/sub-Venus_ses-Venus++v4537++PostMPTP++Depth21520um++20000128_behavior+ecephys.nwb: OK
+2026-12-13 05:03:10,516 [    INFO] [2/439] sub-Venus/sub-Venus_ses-Venus++v3401++PreMPTP++Depth17750um++19990715_behavior+ecephys.nwb: OK
+2026-12-13 05:03:11,061 [    INFO] [3/439] sub-Venus/sub-Venus_ses-Venus++v2501++PreMPTP++Depth20670um++19990527_behavior+ecephys.nwb: OK
+2026-12-13 05:03:11,062 [    INFO] [4/439] sub-Venus/sub-Venus_ses-Venus++v4604++PostMPTP++Depth18400um++20000131_behavior+ecephys.nwb: OK
+2026-12-13 05:03:11,271 [    INFO] [5/439] sub-Venus/sub-Venus_ses-Venus++v2803++PreMPTP++Depth19900um++19990610_behavior+ecephys.nwb: OK
+2026-12-13 05:03:11,358 [    INFO] [6/439] sub-Venus/sub-Venus_ses-Venus++v3208++PreMPTP++Depth19680um++19990701_behavior+ecephys.nwb: OK
+2026-12-13 05:03:11,496 [    INFO] [7/439] sub-Venus/sub-Venus_ses-Venus++v5203++PostMPTP++Depth19600um++20000221_behavior+ecephys.nwb: OK
+2026-12-13 05:03:11,749 [    INFO] [8/439] sub-Venus/sub-Venus_ses-Venus++v4513++PostMPTP++Depth19480um++20000121_behavior+ecephys.nwb: OK
+2026-12-13 05:03:15,383 [    INFO] [9/439] sub-Venus/sub-Venus_ses-Venus++v5815++PostMPTP++Depth18400um++20000403_behavior+ecephys.nwb: OK
+2026-12-13 05:03:15,665 [    INFO] [10/439] sub-Venus/sub-Venus_ses-Venus++v5109++PostMPTP++Depth20600um++20000217_behavior+ecephys.nwb: OK
+2026-12-13 05:03:16,707 [    INFO] [11/439] sub-Venus/sub-Venus_ses-Venus++v5802++PostMPTP++Depth17600um++20000329_behavior+ecephys.nwb: OK
+2026-12-13 05:03:17,015 [    INFO] [12/439] sub-Venus/sub-Venus_ses-Venus++v3801++PreMPTP++Depth19900um++19990805_behavior+ecephys.nwb: OK
+2026-12-13 05:03:17,165 [    INFO] [13/439] sub-Venus/sub-Venus_ses-Venus++v3102++PreMPTP++Depth17600um++19990625_behavior+ecephys.nwb: OK
+2026-12-13 05:03:17,296 [    INFO] [14/439] sub-Venus/sub-Venus_ses-Venus++v3405++PreMPTP++Depth18780um++19990716_behavior+ecephys.nwb: OK
+2026-12-13 05:03:17,365 [    INFO] [15/439] sub-Venus/sub-Venus_ses-Venus++v3003++PreMPTP++Depth18230um++19990623_behavior+ecephys.nwb: OK
+2026-12-13 05:03:17,366 [    INFO] [16/439] sub-Venus/sub-Venus_ses-Venus++v5813++PostMPTP++Depth18500um++20000331_behavior+ecephys.nwb: OK
+2026-12-13 05:03:19,660 [    INFO] [17/439] sub-Venus/sub-Venus_ses-Venus++v4402++PostMPTP++Depth19300um++20000115_behavior+ecephys.nwb: OK
+2026-12-13 05:03:20,833 [    INFO] [18/439] sub-Venus/sub-Venus_ses-Venus++v5601++PostMPTP++Depth17270um++20000229_behavior+ecephys.nwb: OK
+2026-12-13 05:03:21,935 [    INFO] [19/439] sub-Venus/sub-Venus_ses-Venus++v4005++PreMPTP++Depth20580um++19990811_behavior+ecephys.nwb: OK
+2026-12-13 05:03:22,527 [    INFO] [20/439] sub-Venus/sub-Venus_ses-Venus++v5201++PostMPTP++Depth17700um++20000218_behavior+ecephys.nwb: OK
+2026-12-13 05:03:23,089 [    INFO] [21/439] sub-Venus/sub-Venus_ses-Venus++v2601++PreMPTP++Depth18560um++19990601_behavior+ecephys.nwb: OK
+2026-12-13 05:03:23,257 [    INFO] [22/439] sub-Venus/sub-Venus_ses-Venus++v1401++PreMPTP++Depth22990um++19990511_behavior+ecephys.nwb: OK
+2026-12-13 05:03:23,406 [    INFO] [23/439] sub-Venus/sub-Venus_ses-Venus++v3004++PreMPTP++Depth17600um++19990623_behavior+ecephys.nwb: OK
+2026-12-13 05:03:23,937 [    INFO] [24/439] sub-Venus/sub-Venus_ses-Venus++v5806++PostMPTP++Depth17650um++20000330_behavior+ecephys.nwb: OK
+2026-12-13 05:03:24,612 [    INFO] [25/439] sub-Venus/sub-Venus_ses-Venus++v2809++PreMPTP++Depth19100um++19990616_behavior+ecephys.nwb: OK
+2026-12-13 05:03:26,646 [    INFO] [26/439] sub-Venus/sub-Venus_ses-Venus++v4530++PostMPTP++Depth21580um++20000127_behavior+ecephys.nwb: OK
+2026-12-13 05:03:27,226 [    INFO] [27/439] sub-Venus/sub-Venus_ses-Venus++v1004++PreMPTP++Depth20470um++19990409_behavior+ecephys.nwb: OK
+2026-12-13 05:03:27,792 [    INFO] [28/439] sub-Venus/sub-Venus_ses-Venus++v4508++PostMPTP++Depth19200um++20000121_behavior+ecephys.nwb: OK
+2026-12-13 05:03:28,091 [    INFO] [29/439] sub-Venus/sub-Venus_ses-Venus++v3504++PreMPTP++Depth23420um++19990719_behavior+ecephys.nwb: OK
+2026-12-13 05:03:28,415 [    INFO] [30/439] sub-Venus/sub-Venus_ses-Venus++v3501++PreMPTP++Depth20460um++19990716_behavior+ecephys.nwb: OK
+2026-12-13 05:03:28,850 [    INFO] [31/439] sub-Venus/sub-Venus_ses-Venus++v3226++PreMPTP++Depth22300um++19990712_behavior+ecephys.nwb: OK
+2026-12-13 05:03:29,261 [    INFO] [32/439] sub-Venus/sub-Venus_ses-Venus++v2906++PreMPTP++Depth22900um++19990621_behavior+ecephys.nwb: OK
+2026-12-13 05:03:30,057 [    INFO] [33/439] sub-Venus/sub-Venus_ses-Venus++v5605++PostMPTP++Depth17000um++20000314_behavior+ecephys.nwb: OK
+2026-12-13 05:03:31,985 [    INFO] [34/439] sub-Venus/sub-Venus_ses-Venus++v2808++PreMPTP++Depth18800um++19990616_behavior+ecephys.nwb: OK
+2026-12-13 05:03:33,246 [    INFO] [35/439] sub-Venus/sub-Venus_ses-Venus++v4511++PostMPTP++Depth18450um++20000121_behavior+ecephys.nwb: OK
+2026-12-13 05:03:33,439 [    INFO] [36/439] sub-Venus/sub-Venus_ses-Venus++v4515++PostMPTP++Depth19500um++20000124_behavior+ecephys.nwb: OK
+2026-12-13 05:03:33,872 [    INFO] [37/439] sub-Venus/sub-Venus_ses-Venus++v5104++PostMPTP++Depth19140um++20000216_behavior+ecephys.nwb: OK
+2026-12-13 05:03:34,747 [    INFO] [38/439] sub-Venus/sub-Venus_ses-Venus++v2907++PreMPTP++Depth22400um++19990621_behavior+ecephys.nwb: OK
+2026-12-13 05:03:34,956 [    INFO] [39/439] sub-Venus/sub-Venus_ses-Venus++v1703++PreMPTP++Depth18200um++19990518_behavior+ecephys.nwb: OK
+2026-12-13 05:03:35,027 [    INFO] [40/439] sub-Venus/sub-Venus_ses-Venus++v4811++PostMPTP++Depth18570um++20000204_behavior+ecephys.nwb: OK
+2026-12-13 05:03:35,600 [    INFO] [41/439] sub-Venus/sub-Venus_ses-Venus++v5001++PostMPTP++Depth17560um++20000211_behavior+ecephys.nwb: OK
+2026-12-13 05:03:37,169 [    INFO] [42/439] sub-Venus/sub-Venus_ses-Venus++v4409++PostMPTP++Depth18400um++20000117_behavior+ecephys.nwb: OK
+2026-12-13 05:03:38,366 [    INFO] [43/439] sub-Venus/sub-Venus_ses-Venus++v3229++PreMPTP++Depth22300um++19990713_behavior+ecephys.nwb: OK
+2026-12-13 05:03:38,455 [    INFO] [44/439] sub-Venus/sub-Venus_ses-Venus++v5302++PostMPTP++Depth17600um++20000221_behavior+ecephys.nwb: OK
+2026-12-13 05:03:39,127 [    INFO] [45/439] sub-Venus/sub-Venus_ses-Venus++v5305++PostMPTP++Depth19500um++20000221_behavior+ecephys.nwb: OK
+2026-12-13 05:03:39,475 [    INFO] [46/439] sub-Venus/sub-Venus_ses-Venus++v4519++PostMPTP++Depth19110um++20000125_behavior+ecephys.nwb: OK
+2026-12-13 05:03:40,651 [    INFO] [47/439] sub-Venus/sub-Venus_ses-Venus++v1601++PreMPTP++Depth17800um++19990517_behavior+ecephys.nwb: OK
+2026-12-13 05:03:40,869 [    INFO] [48/439] sub-Venus/sub-Venus_ses-Venus++v1402++PreMPTP++Depth23700um++19990511_behavior+ecephys.nwb: OK
+2026-12-13 05:03:41,686 [    INFO] [49/439] sub-Venus/sub-Venus_ses-Venus++v5604++PostMPTP++Depth17960um++20000229_behavior+ecephys.nwb: OK
+2026-12-13 05:03:42,656 [    INFO] [50/439] sub-Venus/sub-Venus_ses-Venus++v4531++PostMPTP++Depth21760um++20000127_behavior+ecephys.nwb: OK
+2026-12-13 05:03:43,493 [    INFO] [51/439] sub-Venus/sub-Venus_ses-Venus++v3403++PreMPTP++Depth18400um++19990715_behavior+ecephys.nwb: OK
+2026-12-13 05:03:43,850 [    INFO] [52/439] sub-Venus/sub-Venus_ses-Venus++v3605++PreMPTP++Depth18650um++19990729_behavior+ecephys.nwb: OK
+2026-12-13 05:03:44,689 [    INFO] [53/439] sub-Venus/sub-Venus_ses-Venus++v3902++PreMPTP++Depth17780um++19990806_behavior+ecephys.nwb: OK
+2026-12-13 05:03:45,149 [    INFO] [54/439] sub-Venus/sub-Venus_ses-Venus++v4504++PostMPTP++Depth18750um++20000120_behavior+ecephys.nwb: OK
+2026-12-13 05:03:46,373 [    INFO] [55/439] sub-Venus/sub-Venus_ses-Venus++v3204++PreMPTP++Depth19500um++19990630_behavior+ecephys.nwb: OK
+2026-12-13 05:03:46,817 [    INFO] [56/439] sub-Venus/sub-Venus_ses-Venus++v1003++PreMPTP++Depth20000um++19990409_behavior+ecephys.nwb: OK
+2026-12-13 05:03:47,536 [    INFO] [57/439] sub-Venus/sub-Venus_ses-Venus++v4902++PostMPTP++Depth17400um++20000207_behavior+ecephys.nwb: OK
+2026-12-13 05:03:47,703 [    INFO] [58/439] sub-Venus/sub-Venus_ses-Venus++v4203++PreMPTP++Depth19400um++19990813_behavior+ecephys.nwb: OK
+2026-12-13 05:03:48,718 [    INFO] [59/439] sub-Venus/sub-Venus_ses-Venus++v4207++PreMPTP++Depth21500um++19990816_behavior+ecephys.nwb: OK
+2026-12-13 05:03:48,960 [    INFO] [60/439] sub-Venus/sub-Venus_ses-Venus++v4536++PostMPTP++Depth22550um++20000128_behavior+ecephys.nwb: OK
+2026-12-13 05:03:50,112 [    INFO] [61/439] sub-Venus/sub-Venus_ses-Venus++v2901++PreMPTP++Depth20550um++19990618_behavior+ecephys.nwb: OK
+2026-12-13 05:03:50,823 [    INFO] [62/439] sub-Venus/sub-Venus_ses-Venus++v3214++PreMPTP++Depth20370um++19990707_behavior+ecephys.nwb: OK
+2026-12-13 05:03:51,799 [    INFO] [63/439] sub-Venus/sub-Venus_ses-Venus++v4805++PostMPTP++Depth18620um++20000203_behavior+ecephys.nwb: OK
+2026-12-13 05:03:51,979 [    INFO] [64/439] sub-Venus/sub-Venus_ses-Venus++v2703++PreMPTP++Depth19880um++19990607_behavior+ecephys.nwb: OK
+2026-12-13 05:03:52,963 [    INFO] [65/439] sub-Venus/sub-Venus_ses-Venus++v5807++PostMPTP++Depth18000um++20000330_behavior+ecephys.nwb: OK
+2026-12-13 05:03:53,282 [    INFO] [66/439] sub-Venus/sub-Venus_ses-Venus++v4815++PostMPTP++Depth18800um++20000207_behavior+ecephys.nwb: OK
+2026-12-13 05:03:53,871 [    INFO] [67/439] sub-Venus/sub-Venus_ses-Venus++v1305++PreMPTP++Depth18430um++19990415_behavior+ecephys.nwb: OK
+2026-12-13 05:03:54,085 [    INFO] [68/439] sub-Venus/sub-Venus_ses-Venus++v4533++PostMPTP++Depth21660um++20000128_behavior+ecephys.nwb: OK
+2026-12-13 05:03:55,168 [    INFO] [69/439] sub-Venus/sub-Venus_ses-Venus++v1304++PreMPTP++Depth19350um++19990415_behavior+ecephys.nwb: OK
+2026-12-13 05:03:55,607 [    INFO] [70/439] sub-Venus/sub-Venus_ses-Venus++v2707++PreMPTP++Depth20940um++19990609_behavior+ecephys.nwb: OK
+2026-12-13 05:03:57,523 [    INFO] [71/439] sub-Venus/sub-Venus_ses-Venus++v3704++PreMPTP++Depth18400um++19990803_behavior+ecephys.nwb: OK
+2026-12-13 05:03:58,080 [    INFO] [72/439] sub-Venus/sub-Venus_ses-Venus++v4814++PostMPTP++Depth18200um++20000207_behavior+ecephys.nwb: OK
+2026-12-13 05:03:58,392 [    INFO] [73/439] sub-Venus/sub-Venus_ses-Venus++v3202++PreMPTP++Depth19100um++19990630_behavior+ecephys.nwb: OK
+2026-12-13 05:03:59,030 [    INFO] [74/439] sub-Venus/sub-Venus_ses-Venus++v4202++PreMPTP++Depth19500um++19990813_behavior+ecephys.nwb: OK
+2026-12-13 05:03:59,330 [    INFO] [75/439] sub-Venus/sub-Venus_ses-Venus++v4509++PostMPTP++Depth20000um++20000121_behavior+ecephys.nwb: OK
+2026-12-13 05:03:59,785 [    INFO] [76/439] sub-Venus/sub-Venus_ses-Venus++v3223++PreMPTP++Depth21150um++19990709_behavior+ecephys.nwb: OK
+2026-12-13 05:04:00,459 [    INFO] [77/439] sub-Venus/sub-Venus_ses-Venus++v3904++PreMPTP++Depth18100um++19990807_behavior+ecephys.nwb: OK
+2026-12-13 05:04:01,603 [    INFO] [78/439] sub-Venus/sub-Venus_ses-Venus++v5006++PostMPTP++Depth19400um++20000211_behavior+ecephys.nwb: OK
+2026-12-13 05:04:03,186 [    INFO] [79/439] sub-Venus/sub-Venus_ses-Venus++v3221++PreMPTP++Depth20570um++19990709_behavior+ecephys.nwb: OK
+2026-12-13 05:04:03,426 [    INFO] [80/439] sub-Venus/sub-Venus_ses-Venus++v4514++PostMPTP++Depth19130um++20000124_behavior+ecephys.nwb: OK
+2026-12-13 05:04:03,954 [    INFO] [81/439] sub-Venus/sub-Venus_ses-Venus++v5112++PostMPTP++Depth19200um++20000218_behavior+ecephys.nwb: OK
+2026-12-13 05:04:04,786 [    INFO] [82/439] sub-Venus/sub-Venus_ses-Venus++v1005++PreMPTP++Depth17880um++19990412_behavior+ecephys.nwb: OK
+2026-12-13 05:04:04,790 [    INFO] [83/439] sub-Venus/sub-Venus_ses-Venus++v4525++PostMPTP++Depth20430um++20000126_behavior+ecephys.nwb: OK
+2026-12-13 05:04:05,105 [    INFO] [84/439] sub-Venus/sub-Venus_ses-Venus++v5003++PostMPTP++Depth18800um++20000211_behavior+ecephys.nwb: OK
+2026-12-13 05:04:06,411 [    INFO] [85/439] sub-Venus/sub-Venus_ses-Venus++v5808++PostMPTP++Depth17700um++20000331_behavior+ecephys.nwb: OK
+2026-12-13 05:04:06,919 [    INFO] [86/439] sub-Venus/sub-Venus_ses-Venus++v4518++PostMPTP++Depth19900um++20000124_behavior+ecephys.nwb: OK
+2026-12-13 05:04:08,029 [    INFO] [87/439] sub-Venus/sub-Venus_ses-Venus++v1303++PreMPTP++Depth18250um++19990415_behavior+ecephys.nwb: OK
+2026-12-13 05:04:08,899 [    INFO] [88/439] sub-Venus/sub-Venus_ses-Venus++v4410++PostMPTP++Depth18800um++20000117_behavior+ecephys.nwb: OK
+2026-12-13 05:04:09,512 [    INFO] [89/439] sub-Venus/sub-Venus_ses-Venus++v3225++PreMPTP++Depth22000um++19990712_behavior+ecephys.nwb: OK
+2026-12-13 05:04:10,494 [    INFO] [90/439] sub-Venus/sub-Venus_ses-Venus++v4101++PreMPTP++Depth23040um++19990813_behavior+ecephys.nwb: OK
+2026-12-13 05:04:10,875 [    INFO] [91/439] sub-Venus/sub-Venus_ses-Venus++v5202++PostMPTP++Depth17900um++20000221_behavior+ecephys.nwb: OK
+2026-12-13 05:04:11,116 [    INFO] [92/439] sub-Venus/sub-Venus_ses-Venus++v5503++PostMPTP++Depth21960um++20000225_behavior+ecephys.nwb: OK
+2026-12-13 05:04:11,726 [    INFO] [93/439] sub-Venus/sub-Venus_ses-Venus++v3101++PreMPTP++Depth17450um++19990625_behavior+ecephys.nwb: OK
+2026-12-13 05:04:12,481 [    INFO] [94/439] sub-Venus/sub-Venus_ses-Venus++v3603++PreMPTP++Depth17870um++19990729_behavior+ecephys.nwb: OK
+2026-12-13 05:04:14,040 [    INFO] [95/439] sub-Venus/sub-Venus_ses-Venus++v1901++PreMPTP++Depth18570um++19990520_behavior+ecephys.nwb: OK
+2026-12-13 05:04:15,310 [    INFO] [96/439] sub-Venus/sub-Venus_ses-Venus++v5105++PostMPTP++Depth19750um++20000216_behavior+ecephys.nwb: OK
+2026-12-13 05:04:15,437 [    INFO] [97/439] sub-Venus/sub-Venus_ses-Venus++v3607++PreMPTP++Depth19650um++19990729_behavior+ecephys.nwb: OK
+2026-12-13 05:04:15,746 [    INFO] [98/439] sub-Venus/sub-Venus_ses-Venus++v3703++PreMPTP++Depth21200um++19990803_behavior+ecephys.nwb: OK
+2026-12-13 05:04:15,813 [    INFO] [99/439] sub-Venus/sub-Venus_ses-Venus++v4507++PostMPTP++Depth19180um++20000121_behavior+ecephys.nwb: OK
+2026-12-13 05:04:16,275 [    INFO] [100/439] sub-Venus/sub-Venus_ses-Venus++v4205++PreMPTP++Depth20110um++19990816_behavior+ecephys.nwb: OK
+2026-12-13 05:04:16,878 [    INFO] [101/439] sub-Venus/sub-Venus_ses-Venus++v3903++PreMPTP++Depth18500um++19990806_behavior+ecephys.nwb: OK
+2026-12-13 05:04:17,306 [    INFO] [102/439] sub-Venus/sub-Venus_ses-Venus++v4813++PostMPTP++Depth18200um++20000207_behavior+ecephys.nwb: OK
+2026-12-13 05:04:19,111 [    INFO] [103/439] sub-Venus/sub-Venus_ses-Venus++v4802++PostMPTP++Depth17700um++20000203_behavior+ecephys.nwb: OK
+2026-12-13 05:04:20,636 [    INFO] [104/439] sub-Venus/sub-Venus_ses-Venus++v4407++PostMPTP++Depth18100um++20000115_behavior+ecephys.nwb: OK
+2026-12-13 05:04:20,732 [    INFO] [105/439] sub-Venus/sub-Venus_ses-Venus++v4006++PreMPTP++Depth20500um++19990812_behavior+ecephys.nwb: OK
+2026-12-13 05:04:21,730 [    INFO] [106/439] sub-Venus/sub-Venus_ses-Venus++v4804++PostMPTP++Depth18200um++20000203_behavior+ecephys.nwb: OK
+2026-12-13 05:04:22,194 [    INFO] [107/439] sub-Venus/sub-Venus_ses-Venus++v5607++PostMPTP++Depth18110um++20000314_behavior+ecephys.nwb: OK
+2026-12-13 05:04:22,207 [    INFO] [108/439] sub-Venus/sub-Venus_ses-Venus++v3006++PreMPTP++Depth18200um++19990623_behavior+ecephys.nwb: OK
+2026-12-13 05:04:22,513 [    INFO] [109/439] sub-Venus/sub-Venus_ses-Venus++v2706++PreMPTP++Depth19980um++19990608_behavior+ecephys.nwb: OK
+2026-12-13 05:04:22,633 [    INFO] [110/439] sub-Venus/sub-Venus_ses-Venus++v4535++PostMPTP++Depth21770um++20000128_behavior+ecephys.nwb: OK
+2026-12-13 05:04:24,122 [    INFO] [111/439] sub-Venus/sub-Venus_ses-Venus++v1902++PreMPTP++Depth18500um++19990520_behavior+ecephys.nwb: OK
+2026-12-13 05:04:26,291 [    INFO] [112/439] sub-Venus/sub-Venus_ses-Venus++v5404++PostMPTP++Depth17900um++20000223_behavior+ecephys.nwb: OK
+2026-12-13 05:04:26,660 [    INFO] [113/439] sub-Venus/sub-Venus_ses-Venus++v5106++PostMPTP++Depth19900um++20000216_behavior+ecephys.nwb: OK
+2026-12-13 05:04:27,232 [    INFO] [114/439] sub-Venus/sub-Venus_ses-Venus++v4903++PostMPTP++Depth21930um++20000207_behavior+ecephys.nwb: OK
+2026-12-13 05:04:27,926 [    INFO] [115/439] sub-Venus/sub-Venus_ses-Venus++v2301++PreMPTP++Depth16780um++19990526_behavior+ecephys.nwb: OK
+2026-12-13 05:04:28,216 [    INFO] [116/439] sub-Venus/sub-Venus_ses-Venus++v3007++PreMPTP++Depth18400um++19990623_behavior+ecephys.nwb: OK
+2026-12-13 05:04:28,339 [    INFO] [117/439] sub-Venus/sub-Venus_ses-Venus++v3222++PreMPTP++Depth20900um++19990709_behavior+ecephys.nwb: OK
+2026-12-13 05:04:28,358 [    INFO] [118/439] sub-Venus/sub-Venus_ses-Venus++v2502++PreMPTP++Depth20100um++19990527_behavior+ecephys.nwb: OK
+2026-12-13 05:04:29,587 [    INFO] [119/439] sub-Venus/sub-Venus_ses-Venus++v4522++PostMPTP++Depth22200um++20000125_behavior+ecephys.nwb: OK
+2026-12-13 05:04:31,807 [    INFO] [120/439] sub-Venus/sub-Venus_ses-Venus++v2602++PreMPTP++Depth18720um++19990601_behavior+ecephys.nwb: OK
+2026-12-13 05:04:32,279 [    INFO] [121/439] sub-Venus/sub-Venus_ses-Venus++v2302++PreMPTP++Depth16900um++19990526_behavior+ecephys.nwb: OK
+2026-12-13 05:04:32,426 [    INFO] [122/439] sub-Venus/sub-Venus_ses-Venus++v4601++PostMPTP++Depth18000um++20000131_behavior+ecephys.nwb: OK
+2026-12-13 05:04:32,869 [    INFO] [123/439] sub-Venus/sub-Venus_ses-Venus++v4201++PreMPTP++Depth17600um++19990813_behavior+ecephys.nwb: OK
+2026-12-13 05:04:33,535 [    INFO] [124/439] sub-Venus/sub-Venus_ses-Venus++v5114++PostMPTP++Depth19880um++20000218_behavior+ecephys.nwb: OK
+2026-12-13 05:04:33,556 [    INFO] [125/439] sub-Venus/sub-Venus_ses-Venus++v4411++PostMPTP++Depth18000um++20000118_behavior+ecephys.nwb: OK
+2026-12-13 05:04:34,283 [    INFO] [126/439] sub-Venus/sub-Venus_ses-Venus++v1702++PreMPTP++Depth17500um++19990518_behavior+ecephys.nwb: OK
+2026-12-13 05:04:34,884 [    INFO] [127/439] sub-Venus/sub-Venus_ses-Venus++v5805++PostMPTP++Depth17700um++20000330_behavior+ecephys.nwb: OK
+2026-12-13 05:04:38,195 [    INFO] [128/439] sub-Venus/sub-Venus_ses-Venus++v5803++PostMPTP++Depth17600um++20000330_behavior+ecephys.nwb: OK
+2026-12-13 05:04:38,227 [    INFO] [129/439] sub-Venus/sub-Venus_ses-Venus++v4602++PostMPTP++Depth18630um++20000131_behavior+ecephys.nwb: OK
+2026-12-13 05:04:38,360 [    INFO] [130/439] sub-Venus/sub-Venus_ses-Venus++v4532++PostMPTP++Depth21250um++20000128_behavior+ecephys.nwb: OK
+2026-12-13 05:04:38,832 [    INFO] [131/439] sub-Venus/sub-Venus_ses-Venus++v4812++PostMPTP++Depth18900um++20000204_behavior+ecephys.nwb: OK
+2026-12-13 05:04:38,991 [    INFO] [132/439] sub-Venus/sub-Venus_ses-Venus++v3227++PreMPTP++Depth21570um++19990713_behavior+ecephys.nwb: OK
+2026-12-13 05:04:39,433 [    INFO] [133/439] sub-Venus/sub-Venus_ses-Venus++v3608++PreMPTP++Depth19320um++19990729_behavior+ecephys.nwb: OK
+2026-12-13 05:04:39,772 [    INFO] [134/439] sub-Venus/sub-Venus_ses-Venus++v3901++PreMPTP++Depth18300um++19990806_behavior+ecephys.nwb: OK
+2026-12-13 05:04:40,344 [    INFO] [135/439] sub-Venus/sub-Venus_ses-Venus++v4703++PostMPTP++Depth22800um++20000202_behavior+ecephys.nwb: OK
+2026-12-13 05:04:43,333 [    INFO] [136/439] sub-Venus/sub-Venus_ses-Venus++v3002++PreMPTP++Depth17800um++19990623_behavior+ecephys.nwb: OK
+2026-12-13 05:04:43,841 [    INFO] [137/439] sub-Venus/sub-Venus_ses-Venus++v4702++PostMPTP++Depth22900um++20000202_behavior+ecephys.nwb: OK
+2026-12-13 05:04:44,352 [    INFO] [138/439] sub-Venus/sub-Venus_ses-Venus++v5801++PostMPTP++Depth17770um++20000329_behavior+ecephys.nwb: OK
+2026-12-13 05:04:44,615 [    INFO] [139/439] sub-Venus/sub-Venus_ses-Venus++v5108++PostMPTP++Depth19800um++20000217_behavior+ecephys.nwb: OK
+2026-12-13 05:04:44,850 [    INFO] [140/439] sub-Venus/sub-Venus_ses-Venus++v2704++PreMPTP++Depth19400um++19990608_behavior+ecephys.nwb: OK
+2026-12-13 05:04:44,943 [    INFO] [141/439] sub-Venus/sub-Venus_ses-Venus++v4526++PostMPTP++Depth21110um++20000126_behavior+ecephys.nwb: OK
+2026-12-13 05:04:45,333 [    INFO] [142/439] sub-Venus/sub-Venus_ses-Venus++v4808++PostMPTP++Depth18600um++20000204_behavior+ecephys.nwb: OK
+2026-12-13 05:04:46,085 [    INFO] [143/439] sub-Venus/sub-Venus_ses-Venus++v2701++PreMPTP++Depth19650um++19990607_behavior+ecephys.nwb: OK
+2026-12-13 05:04:49,356 [    INFO] [144/439] sub-Venus/sub-Venus_ses-Venus++v4001++PreMPTP++Depth21300um++19990810_behavior+ecephys.nwb: OK
+2026-12-13 05:04:49,378 [    INFO] [145/439] sub-Venus/sub-Venus_ses-Venus++v5606++PostMPTP++Depth18500um++20000314_behavior+ecephys.nwb: OK
+2026-12-13 05:04:50,442 [    INFO] [146/439] sub-Venus/sub-Venus_ses-Venus++v4524++PostMPTP++Depth19900um++20000126_behavior+ecephys.nwb: OK
+2026-12-13 05:04:50,858 [    INFO] [147/439] sub-Venus/sub-Venus_ses-Venus++v1006++PreMPTP++Depth18770um++19990412_behavior+ecephys.nwb: OK
+2026-12-13 05:04:51,047 [    INFO] [148/439] sub-Venus/sub-Venus_ses-Venus++v4701++PostMPTP++Depth21100um++20000202_behavior+ecephys.nwb: OK
+2026-12-13 05:04:51,086 [    INFO] [149/439] sub-Venus/sub-Venus_ses-Venus++v3209++PreMPTP++Depth19400um++19990706_behavior+ecephys.nwb: OK
+2026-12-13 05:04:51,586 [    INFO] [150/439] sub-Venus/sub-Venus_ses-Venus++v4527++PostMPTP++Depth21600um++20000126_behavior+ecephys.nwb: OK
+2026-12-13 05:04:51,758 [    INFO] [151/439] sub-Venus/sub-Venus_ses-Venus++v5115++PostMPTP++Depth20000um++20000218_behavior+ecephys.nwb: OK
+2026-12-13 05:04:54,523 [    INFO] [152/439] sub-Venus/sub-Venus_ses-Venus++v1101++PreMPTP++Depth17900um++19990413_behavior+ecephys.nwb: OK
+2026-12-13 05:04:55,451 [    INFO] [153/439] sub-Venus/sub-Venus_ses-Venus++v5101++PostMPTP++Depth17600um++20000215_behavior+ecephys.nwb: OK
+2026-12-13 05:04:55,717 [    INFO] [154/439] sub-Venus/sub-Venus_ses-Venus++v5111++PostMPTP++Depth20860um++20000217_behavior+ecephys.nwb: OK
+2026-12-13 05:04:56,581 [    INFO] [155/439] sub-Venus/sub-Venus_ses-Venus++v3109++PreMPTP++Depth18370um++19990629_behavior+ecephys.nwb: OK
+2026-12-13 05:04:56,673 [    INFO] [156/439] sub-Venus/sub-Venus_ses-Venus++v3602++PreMPTP++Depth18600um++19990728_behavior+ecephys.nwb: OK
+2026-12-13 05:04:57,286 [    INFO] [157/439] sub-Venus/sub-Venus_ses-Venus++v1102++PreMPTP++Depth17410um++19990413_behavior+ecephys.nwb: OK
+2026-12-13 05:04:58,405 [    INFO] [158/439] sub-Venus/sub-Venus_ses-Venus++v3220++PreMPTP++Depth20500um++19990709_behavior+ecephys.nwb: OK
+2026-12-13 05:04:58,742 [    INFO] [159/439] sub-Venus/sub-Venus_ses-Venus++v3604++PreMPTP++Depth17960um++19990729_behavior+ecephys.nwb: OK
+2026-12-13 05:05:00,155 [    INFO] [160/439] sub-Venus/sub-Venus_ses-Venus++v4512++PostMPTP++Depth19360um++20000121_behavior+ecephys.nwb: OK
+2026-12-13 05:05:01,075 [    INFO] [161/439] sub-Venus/sub-Venus_ses-Venus++v1301++PreMPTP++Depth18200um++19990415_behavior+ecephys.nwb: OK
+2026-12-13 05:05:01,483 [    INFO] [162/439] sub-Venus/sub-Venus_ses-Venus++v5401++PostMPTP++Depth17200um++20000223_behavior+ecephys.nwb: OK
+2026-12-13 05:05:01,876 [    INFO] [163/439] sub-Venus/sub-Venus_ses-Venus++v3108++PreMPTP++Depth18300um++19990629_behavior+ecephys.nwb: OK
+2026-12-13 05:05:02,115 [    INFO] [164/439] sub-Venus/sub-Venus_ses-Venus++v3506++PreMPTP++Depth23460um++19990719_behavior+ecephys.nwb: OK
+2026-12-13 05:05:02,819 [    INFO] [165/439] sub-Venus/sub-Venus_ses-Venus++v3601++PreMPTP++Depth18300um++19990728_behavior+ecephys.nwb: OK
+2026-12-13 05:05:02,858 [    INFO] [166/439] sub-Venus/sub-Venus_ses-Venus++v3213++PreMPTP++Depth18400um++19990707_behavior+ecephys.nwb: OK
+2026-12-13 05:05:04,513 [    INFO] [167/439] sub-Venus/sub-Venus_ses-Venus++v3702++PreMPTP++Depth20330um++19990803_behavior+ecephys.nwb: OK
+2026-12-13 05:05:06,009 [    INFO] [168/439] sub-Venus/sub-Venus_ses-Venus++v5103++PostMPTP++Depth18200um++20000216_behavior+ecephys.nwb: OK
+2026-12-13 05:05:07,143 [    INFO] [169/439] sub-Venus/sub-Venus_ses-Venus++v5113++PostMPTP++Depth19300um++20000218_behavior+ecephys.nwb: OK
+2026-12-13 05:05:07,843 [    INFO] [170/439] sub-Venus/sub-Venus_ses-Venus++v4206++PreMPTP++Depth20400um++19990816_behavior+ecephys.nwb: OK
+2026-12-13 05:05:07,934 [    INFO] [171/439] sub-Venus/sub-Venus_ses-Venus++v2801++PreMPTP++Depth18750um++19990610_behavior+ecephys.nwb: OK
+2026-12-13 05:05:08,151 [    INFO] [172/439] sub-Venus/sub-Venus_ses-Venus++v3001++PreMPTP++Depth17500um++19990623_behavior+ecephys.nwb: OK
+2026-12-13 05:05:08,516 [    INFO] [173/439] sub-Venus/sub-Venus_ses-Venus++v3230++PreMPTP++Depth22370um++19990713_behavior+ecephys.nwb: OK
+2026-12-13 05:05:08,651 [    INFO] [174/439] sub-Venus/sub-Venus_ses-Venus++v2807++PreMPTP++Depth18530um++19990616_behavior+ecephys.nwb: OK
+2026-12-13 05:05:09,860 [    INFO] [175/439] sub-Venus/sub-Venus_ses-Venus++v3705++PreMPTP++Depth19660um++19990803_behavior+ecephys.nwb: OK
+2026-12-13 05:05:10,829 [    INFO] [176/439] sub-Venus/sub-Venus_ses-Venus++v2001++PreMPTP++Depth22520um++19990524_behavior+ecephys.nwb: OK
+2026-12-13 05:05:11,931 [    INFO] [177/439] sub-Venus/sub-Venus_ses-Venus++v2903++PreMPTP++Depth21900um++19990618_behavior+ecephys.nwb: OK
+2026-12-13 05:05:13,293 [    INFO] [178/439] sub-Venus/sub-Venus_ses-Venus++v5804++PostMPTP++Depth17500um++20000330_behavior+ecephys.nwb: OK
+2026-12-13 05:05:13,342 [    INFO] [179/439] sub-Venus/sub-Venus_ses-Venus++v3224++PreMPTP++Depth20300um++19990712_behavior+ecephys.nwb: OK
+2026-12-13 05:05:14,241 [    INFO] [180/439] sub-Venus/sub-Venus_ses-Venus++v3404++PreMPTP++Depth18710um++19990716_behavior+ecephys.nwb: OK
+2026-12-13 05:05:14,645 [    INFO] [181/439] sub-Venus/sub-Venus_ses-Venus++v5102++PostMPTP++Depth19240um++20000215_behavior+ecephys.nwb: OK
+2026-12-13 05:05:14,691 [    INFO] [182/439] sub-Venus/sub-Venus_ses-Venus++v3217++PreMPTP++Depth20700um++19990708_behavior+ecephys.nwb: OK
+2026-12-13 05:05:15,052 [    INFO] [183/439] sub-Venus/sub-Venus_ses-Venus++v2811++PreMPTP++Depth19000um++19990617_behavior+ecephys.nwb: OK
+2026-12-13 05:05:16,195 [    INFO] [184/439] sub-Venus/sub-Venus_ses-Venus++v3402++PreMPTP++Depth18280um++19990715_behavior+ecephys.nwb: OK
+2026-12-13 05:05:16,873 [    INFO] [185/439] sub-Venus/sub-Venus_ses-Venus++v4403++PostMPTP++Depth18000um++20000115_behavior+ecephys.nwb: OK
+2026-12-13 05:05:18,373 [    INFO] [186/439] sub-Venus/sub-Venus_ses-Venus++v4501++PostMPTP++Depth17630um++20000119_behavior+ecephys.nwb: OK
+2026-12-13 05:05:18,806 [    INFO] [187/439] sub-Venus/sub-Venus_ses-Venus++v3212++PreMPTP++Depth18400um++19990707_behavior+ecephys.nwb: OK
+2026-12-13 05:05:19,563 [    INFO] [188/439] sub-Venus/sub-Venus_ses-Venus++v3701++PreMPTP++Depth19340um++19990803_behavior+ecephys.nwb: OK
+2026-12-13 05:05:20,035 [    INFO] [189/439] sub-Venus/sub-Venus_ses-Venus++v4807++PostMPTP++Depth18360um++20000204_behavior+ecephys.nwb: OK
+2026-12-13 05:05:20,433 [    INFO] [190/439] sub-Venus/sub-Venus_ses-Venus++v5116++PostMPTP++Depth20500um++20000218_behavior+ecephys.nwb: OK
+2026-12-13 05:05:20,784 [    INFO] [191/439] sub-Venus/sub-Venus_ses-Venus++v4529++PostMPTP++Depth20600um++20000127_behavior+ecephys.nwb: OK
+2026-12-13 05:05:22,233 [    INFO] [192/439] sub-Venus/sub-Venus_ses-Venus++v4004++PreMPTP++Depth20240um++19990811_behavior+ecephys.nwb: OK
+2026-12-13 05:05:22,919 [    INFO] [193/439] sub-Venus/sub-Venus_ses-Venus++v5002++PostMPTP++Depth18500um++20000211_behavior+ecephys.nwb: OK
+2026-12-13 05:05:24,795 [    INFO] [194/439] sub-Venus/sub-Venus_ses-Venus++v2802++PreMPTP++Depth19600um++19990610_behavior+ecephys.nwb: OK
+2026-12-13 05:05:24,916 [    INFO] [195/439] sub-Venus/sub-Venus_ses-Venus++v5502++PostMPTP++Depth20400um++20000225_behavior+ecephys.nwb: OK
+2026-12-13 05:05:25,018 [    INFO] [196/439] sub-Venus/sub-Venus_ses-Venus++v5004++PostMPTP++Depth19000um++20000211_behavior+ecephys.nwb: OK
+2026-12-13 05:05:25,943 [    INFO] [197/439] sub-Venus/sub-Venus_ses-Venus++v3206++PreMPTP++Depth18970um++19990701_behavior+ecephys.nwb: OK
+2026-12-13 05:05:26,322 [    INFO] [198/439] sub-Venus/sub-Venus_ses-Venus++v3210++PreMPTP++Depth19900um++19990706_behavior+ecephys.nwb: OK
+2026-12-13 05:05:26,515 [    INFO] [199/439] sub-Venus/sub-Venus_ses-Venus++v4803++PostMPTP++Depth18000um++20000203_behavior+ecephys.nwb: OK
+2026-12-13 05:05:27,721 [    INFO] [200/439] sub-Venus/sub-Venus_ses-Venus++v4606++PostMPTP++Depth19000um++20000201_behavior+ecephys.nwb: OK
+2026-12-13 05:05:28,164 [    INFO] [201/439] sub-Venus/sub-Venus_ses-Venus++v3301++PreMPTP++Depth17250um++19990714_behavior+ecephys.nwb: OK
+2026-12-13 05:05:29,856 [    INFO] [202/439] sub-Venus/sub-Venus_ses-Venus++v3005++PreMPTP++Depth17700um++19990623_behavior+ecephys.nwb: OK
+2026-12-13 05:05:30,435 [    INFO] [203/439] sub-Venus/sub-Venus_ses-Venus++v2806++PreMPTP++Depth19800um++19990611_behavior+ecephys.nwb: OK
+2026-12-13 05:05:31,179 [    INFO] [204/439] sub-Venus/sub-Venus_ses-Venus++v4521++PostMPTP++Depth20170um++20000125_behavior+ecephys.nwb: OK
+2026-12-13 05:05:31,809 [    INFO] [205/439] sub-Venus/sub-Venus_ses-Venus++v3302++PreMPTP++Depth17360um++19990714_behavior+ecephys.nwb: OK
+2026-12-13 05:05:32,107 [    INFO] [206/439] sub-Venus/sub-Venus_ses-Venus++v5811++PostMPTP++Depth18300um++20000331_behavior+ecephys.nwb: OK
+2026-12-13 05:05:32,175 [    INFO] [207/439] sub-Venus/sub-Venus_ses-Venus++v4810++PostMPTP++Depth18900um++20000204_behavior+ecephys.nwb: OK
+2026-12-13 05:05:33,455 [    INFO] [208/439] sub-Venus/sub-Venus_ses-Venus++v2904++PreMPTP++Depth22110um++19990621_behavior+ecephys.nwb: OK
+2026-12-13 05:05:33,674 [    INFO] [209/439] sub-Venus/sub-Venus_ses-Venus++v4534++PostMPTP++Depth21560um++20000128_behavior+ecephys.nwb: OK
+2026-12-13 05:05:35,226 [    INFO] [210/439] sub-Venus/sub-Venus_ses-Venus++v2805++PreMPTP++Depth19940um++19990611_behavior+ecephys.nwb: OK
+2026-12-13 05:05:36,102 [    INFO] [211/439] sub-Venus/sub-Venus_ses-Venus++v4605++PostMPTP++Depth18650um++20000201_behavior+ecephys.nwb: OK
+2026-12-13 05:05:37,149 [    INFO] [212/439] sub-Venus/sub-Venus_ses-Venus++v2401++PreMPTP++Depth22400um++19990526_behavior+ecephys.nwb: OK
+2026-12-13 05:05:37,731 [    INFO] [213/439] sub-Venus/sub-Venus_ses-Venus++v3503++PreMPTP++Depth23230um++19990719_behavior+ecephys.nwb: OK
+2026-12-13 05:05:37,933 [    INFO] [214/439] sub-Venus/sub-Venus_ses-Venus++v3609++PreMPTP++Depth19860um++19990729_behavior+ecephys.nwb: OK
+2026-12-13 05:05:38,017 [    INFO] [215/439] sub-Venus/sub-Venus_ses-Venus++v5304++PostMPTP++Depth17200um++20000221_behavior+ecephys.nwb: OK
+2026-12-13 05:05:39,225 [    INFO] [216/439] sub-Venus/sub-Venus_ses-Venus++v4520++PostMPTP++Depth19870um++20000125_behavior+ecephys.nwb: OK
+2026-12-13 05:05:39,237 [    INFO] [217/439] sub-Venus/sub-Venus_ses-Venus++v1602++PreMPTP++Depth18000um++19990517_behavior+ecephys.nwb: OK
+2026-12-13 05:05:41,447 [    INFO] [218/439] sub-Venus/sub-Venus_ses-Venus++v2705++PreMPTP++Depth19720um++19990608_behavior+ecephys.nwb: OK
+2026-12-13 05:05:42,006 [    INFO] [219/439] sub-Venus/sub-Venus_ses-Venus++v4204++PreMPTP++Depth21930um++19990813_behavior+ecephys.nwb: OK
+2026-12-13 05:05:42,912 [    INFO] [220/439] sub-Venus/sub-Venus_ses-Venus++v4503++PostMPTP++Depth18500um++20000120_behavior+ecephys.nwb: OK
+2026-12-13 05:05:43,075 [    INFO] [221/439] sub-Venus/sub-Venus_ses-Venus++v5810++PostMPTP++Depth18100um++20000331_behavior+ecephys.nwb: OK
+2026-12-13 05:05:43,151 [    INFO] [222/439] sub-Venus/sub-Venus_ses-Venus++v4505++PostMPTP++Depth18900um++20000120_behavior+ecephys.nwb: OK
+2026-12-13 05:05:43,385 [    INFO] [223/439] sub-Venus/sub-Venus_ses-Venus++v1403++PreMPTP++Depth23270um++19990512_behavior+ecephys.nwb: OK
+2026-12-13 05:05:44,470 [    INFO] [224/439] sub-Venus/sub-Venus_ses-Venus++v1302++PreMPTP++Depth18770um++19990415_behavior+ecephys.nwb: OK
+2026-12-13 05:05:44,870 [    INFO] [225/439] sub-Venus/sub-Venus_ses-Venus++v1002++PreMPTP++Depth19800um++19990409_behavior+ecephys.nwb: OK
+2026-12-13 05:05:46,765 [    INFO] [226/439] sub-Venus/sub-Venus_ses-Venus++v1001++PreMPTP++Depth19000um++19990409_behavior+ecephys.nwb: OK
+2026-12-13 05:05:47,975 [    INFO] [227/439] sub-Venus/sub-Venus_ses-Venus++v4412++PostMPTP++Depth19100um++20000118_behavior+ecephys.nwb: OK
+2026-12-13 05:05:48,260 [    INFO] [228/439] sub-Venus/sub-Venus_ses-Venus++v4408++PostMPTP++Depth17960um++20000117_behavior+ecephys.nwb: OK
+2026-12-13 05:05:48,901 [    INFO] [229/439] sub-Venus/sub-Venus_ses-Venus++v5403++PostMPTP++Depth17800um++20000223_behavior+ecephys.nwb: OK
+2026-12-13 05:05:48,908 [    INFO] [230/439] sub-Venus/sub-Venus_ses-Venus++v4003++PreMPTP++Depth19880um++19990811_behavior+ecephys.nwb: OK
+2026-12-13 05:05:48,945 [    INFO] [231/439] sub-Venus/sub-Venus_ses-Venus++v4405++PostMPTP++Depth18400um++20000115_behavior+ecephys.nwb: OK
+2026-12-13 05:05:49,638 [    INFO] [232/439] sub-Venus/sub-Venus_ses-Venus++v4302++PostMPTP++Depth18900um++20000113_behavior+ecephys.nwb: OK
+2026-12-13 05:05:50,633 [    INFO] [233/439] sub-Venus/sub-Venus_ses-Venus++v4406++PostMPTP++Depth18300um++20000115_behavior+ecephys.nwb: OK
+2026-12-13 05:05:52,445 [    INFO] [234/439] sub-Venus/sub-Venus_ses-Venus++v3219++PreMPTP++Depth20850um++19990708_behavior+ecephys.nwb: OK
+2026-12-13 05:05:53,082 [    INFO] [235/439] sub-Venus/sub-Venus_ses-Venus++v3228++PreMPTP++Depth22260um++19990713_behavior+ecephys.nwb: OK
+2026-12-13 05:05:53,985 [    INFO] [236/439] sub-Venus/sub-Venus_ses-Venus++v3105++PreMPTP++Depth18200um++19990628_behavior+ecephys.nwb: OK
+2026-12-13 05:05:54,520 [    INFO] [237/439] sub-Venus/sub-Venus_ses-Venus++v1103++PreMPTP++Depth18000um++19990413_behavior+ecephys.nwb: OK
+2026-12-13 05:05:55,717 [    INFO] [238/439] sub-Venus/sub-Venus_ses-Venus++v3207++PreMPTP++Depth19360um++19990701_behavior+ecephys.nwb: OK
+2026-12-13 05:05:55,719 [    INFO] [239/439] sub-Venus/sub-Venus_ses-Venus++v3303++PreMPTP++Depth17600um++19990714_behavior+ecephys.nwb: OK
+2026-12-13 05:05:55,878 [    INFO] [240/439] sub-Venus/sub-Venus_ses-Venus++v5107++PostMPTP++Depth20040um++20000217_behavior+ecephys.nwb: OK
+2026-12-13 05:05:55,907 [    INFO] [241/439] sub-Venus/sub-Venus_ses-Venus++v3104++PreMPTP++Depth18160um++19990625_behavior+ecephys.nwb: OK
+2026-12-13 05:05:58,686 [    INFO] [242/439] sub-Venus/sub-Venus_ses-Venus++v2804++PreMPTP++Depth19300um++19990611_behavior+ecephys.nwb: OK
+2026-12-13 05:05:58,947 [    INFO] [243/439] sub-Venus/sub-Venus_ses-Venus++v3803++PreMPTP++Depth21400um++19990805_behavior+ecephys.nwb: OK
+2026-12-13 05:05:59,122 [    INFO] [244/439] sub-Venus/sub-Venus_ses-Venus++v5303++PostMPTP++Depth17000um++20000221_behavior+ecephys.nwb: OK
+2026-12-13 05:05:59,358 [    INFO] [245/439] sub-Venus/sub-Venus_ses-Venus++v3218++PreMPTP++Depth20760um++19990708_behavior+ecephys.nwb: OK
+2026-12-13 05:06:00,746 [    INFO] [246/439] sub-Venus/sub-Venus_ses-Venus++v4401++PostMPTP++Depth19100um++20000115_behavior+ecephys.nwb: OK
+2026-12-13 05:06:02,026 [    INFO] [247/439] sub-Venus/sub-Venus_ses-Venus++v1802++PreMPTP++Depth18190um++19990520_behavior+ecephys.nwb: OK
+2026-12-13 05:06:03,127 [    INFO] [248/439] sub-Venus/sub-Venus_ses-Venus++v5110++PostMPTP++Depth21000um++20000217_behavior+ecephys.nwb: OK
+2026-12-13 05:06:03,193 [    INFO] [249/439] sub-Venus/sub-Venus_ses-Venus++v1501++PreMPTP++Depth19700um++19990513_behavior+ecephys.nwb: OK
+2026-12-13 05:06:03,238 [    INFO] [250/439] sub-Venus/sub-Venus_ses-Venus++v4301++PostMPTP++Depth19200um++20000113_behavior+ecephys.nwb: OK
+2026-12-13 05:06:04,961 [    INFO] [251/439] sub-Venus/sub-Venus_ses-Venus++v0601++PreMPTP++Depth19500um++19990407_behavior+ecephys.nwb: OK
+2026-12-13 05:06:05,287 [    INFO] [252/439] sub-Venus/sub-Venus_ses-Venus++v3201++PreMPTP++Depth18020um++19990629_behavior+ecephys.nwb: OK
+2026-12-13 05:06:05,518 [    INFO] [253/439] sub-Venus/sub-Venus_ses-Venus++v4516++PostMPTP++Depth19500um++20000124_behavior+ecephys.nwb: OK
+2026-12-13 05:06:06,306 [    INFO] [254/439] sub-Venus/sub-Venus_ses-Venus++v5501++PostMPTP++Depth18980um++20000225_behavior+ecephys.nwb: OK
+2026-12-13 05:06:07,616 [    INFO] [255/439] sub-Venus/sub-Venus_ses-Venus++v5005++PostMPTP++Depth19150um++20000211_behavior+ecephys.nwb: OK
+2026-12-13 05:06:08,904 [    INFO] [256/439] sub-Venus/sub-Venus_ses-Venus++v2810++PreMPTP++Depth18900um++19990617_behavior+ecephys.nwb: OK
+2026-12-13 05:06:09,202 [    INFO] [257/439] sub-Venus/sub-Venus_ses-Venus++v4901++PostMPTP++Depth17400um++20000207_behavior+ecephys.nwb: OK
+2026-12-13 05:06:09,713 [    INFO] [258/439] sub-Venus/sub-Venus_ses-Venus++v3216++PreMPTP++Depth20500um++19990708_behavior+ecephys.nwb: OK
+2026-12-13 05:06:10,284 [    INFO] [259/439] sub-Venus/sub-Venus_ses-Venus++v4517++PostMPTP++Depth19860um++20000124_behavior+ecephys.nwb: OK
+2026-12-13 05:06:11,023 [    INFO] [260/439] sub-Venus/sub-Venus_ses-Venus++v5814++PostMPTP++Depth18450um++20000331_behavior+ecephys.nwb: OK
+2026-12-13 05:06:11,369 [    INFO] [261/439] sub-Venus/sub-Venus_ses-Venus++v5402++PostMPTP++Depth17700um++20000223_behavior+ecephys.nwb: OK
+2026-12-13 05:06:12,023 [    INFO] [262/439] sub-Venus/sub-Venus_ses-Venus++v0502++PreMPTP++Depth22130um++19990406_behavior+ecephys.nwb: OK
+2026-12-13 05:06:13,307 [    INFO] [263/439] sub-Venus/sub-Venus_ses-Venus++v5602++PostMPTP++Depth17270um++20000229_behavior+ecephys.nwb: OK
+2026-12-13 05:06:14,643 [    INFO] [264/439] sub-Venus/sub-Venus_ses-Venus++v3215++PreMPTP++Depth19300um++19990708_behavior+ecephys.nwb: OK
+2026-12-13 05:06:15,057 [    INFO] [265/439] sub-Venus/sub-Venus_ses-Venus++v3606++PreMPTP++Depth19420um++19990729_behavior+ecephys.nwb: OK
+2026-12-13 05:06:15,297 [    INFO] [266/439] sub-Venus/sub-Venus_ses-Venus++v3103++PreMPTP++Depth17800um++19990625_behavior+ecephys.nwb: OK
+2026-12-13 05:06:15,611 [    INFO] [267/439] sub-Venus/sub-Venus_ses-Venus++v3211++PreMPTP++Depth20400um++19990706_behavior+ecephys.nwb: OK
+2026-12-13 05:06:16,508 [    INFO] [268/439] sub-Venus/sub-Venus_ses-Venus++v5608++PostMPTP++Depth18570um++20000314_behavior+ecephys.nwb: OK
+2026-12-13 05:06:16,663 [    INFO] [269/439] sub-Venus/sub-Venus_ses-Venus++v4506++PostMPTP++Depth19300um++20000120_behavior+ecephys.nwb: OK
+2026-12-13 05:06:18,104 [    INFO] [270/439] sub-Venus/sub-Venus_ses-Venus++v5603++PostMPTP++Depth18040um++20000229_behavior+ecephys.nwb: OK
+2026-12-13 05:06:18,702 [    INFO] [271/439] sub-Venus/sub-Venus_ses-Venus++v3107++PreMPTP++Depth18100um++19990629_behavior+ecephys.nwb: OK
+2026-12-13 05:06:20,036 [    INFO] [272/439] sub-Venus/sub-Venus_ses-Venus++v2902++PreMPTP++Depth21000um++19990618_behavior+ecephys.nwb: OK
+2026-12-13 05:06:20,418 [    INFO] [273/439] sub-Venus/sub-Venus_ses-Venus++v3106++PreMPTP++Depth18500um++19990628_behavior+ecephys.nwb: OK
+2026-12-13 05:06:20,548 [    INFO] [274/439] sub-Venus/sub-Venus_ses-Venus++v2905++PreMPTP++Depth22130um++19990621_behavior+ecephys.nwb: OK
+2026-12-13 05:06:21,598 [    INFO] [275/439] sub-Venus/sub-Venus_ses-Venus++v5301++PostMPTP++Depth17800um++20000221_behavior+ecephys.nwb: OK
+2026-12-13 05:06:21,780 [    INFO] [276/439] sub-Venus/sub-Venus_ses-Venus++v1801++PreMPTP++Depth17900um++19990520_behavior+ecephys.nwb: OK
+2026-12-13 05:06:22,971 [    INFO] [277/439] sub-Venus/sub-Venus_ses-Venus++v4809++PostMPTP++Depth18740um++20000204_behavior+ecephys.nwb: OK
+2026-12-13 05:06:23,622 [    INFO] [278/439] sub-Venus/sub-Venus_ses-Venus++v4510++PostMPTP++Depth19950um++20000121_behavior+ecephys.nwb: OK
+2026-12-13 05:06:24,068 [    INFO] [279/439] sub-Venus/sub-Venus_ses-Venus++v4704++PostMPTP++Depth23000um++20000202_behavior+ecephys.nwb: OK
+2026-12-13 05:06:24,997 [    INFO] [280/439] sub-Venus/sub-Venus_ses-Venus++v4523++PostMPTP++Depth22420um++20000125_behavior+ecephys.nwb: OK
+2026-12-13 05:06:25,910 [    INFO] [281/439] sub-Venus/sub-Venus_ses-Venus++v3802++PreMPTP++Depth20400um++19990805_behavior+ecephys.nwb: OK
+2026-12-13 05:06:26,522 [    INFO] [282/439] sub-Venus/sub-Venus_ses-Venus++v3502++PreMPTP++Depth23330um++19990719_behavior+ecephys.nwb: OK
+2026-12-13 05:06:27,464 [    INFO] [283/439] sub-Venus/sub-Venus_ses-Venus++v4801++PostMPTP++Depth17180um++20000203_behavior+ecephys.nwb: OK
+2026-12-13 05:06:27,661 [    INFO] [284/439] sub-Venus/sub-Venus_ses-Venus++v4528++PostMPTP++Depth20200um++20000127_behavior+ecephys.nwb: OK
+2026-12-13 05:06:27,931 [    INFO] [285/439] sub-Venus/sub-Venus_ses-Venus++v3203++PreMPTP++Depth19300um++19990630_behavior+ecephys.nwb: OK
+2026-12-13 05:06:29,462 [    INFO] [286/439] sub-Venus/sub-Venus_ses-Venus++v5809++PostMPTP++Depth17860um++20000331_behavior+ecephys.nwb: OK
+2026-12-13 05:06:29,709 [    INFO] [287/439] sub-Venus/sub-Venus_ses-Venus++v3505++PreMPTP++Depth23070um++19990719_behavior+ecephys.nwb: OK
+2026-12-13 05:06:31,021 [    INFO] [288/439] sub-Venus/sub-Venus_ses-Venus++v4002++PreMPTP++Depth19400um++19990811_behavior+ecephys.nwb: OK
+2026-12-13 05:06:31,134 [    INFO] [289/439] sub-Venus/sub-Venus_ses-Venus++v4502++PostMPTP++Depth18380um++20000119_behavior+ecephys.nwb: OK
+2026-12-13 05:06:32,477 [    INFO] [290/439] sub-Leu/sub-Leu_ses-Leu++l9801++PreMPTP++Depth24000um++19930121_behavior+ecephys.nwb: OK
+2026-12-13 05:06:32,615 [    INFO] [291/439] sub-Leu/sub-Leu_ses-Leu++l10602++PreMPTP++Depth21820um++19930313_behavior+ecephys.nwb: OK
+2026-12-13 05:06:33,058 [    INFO] [292/439] sub-Venus/sub-Venus_ses-Venus++v4806++PostMPTP++Depth17700um++20000204_behavior+ecephys.nwb: OK
+2026-12-13 05:06:34,136 [    INFO] [293/439] sub-Leu/sub-Leu_ses-Leu++l9102++PreMPTP++Depth23370um++19930114_behavior+ecephys.nwb: OK
+2026-12-13 05:06:34,338 [    INFO] [294/439] sub-Venus/sub-Venus_ses-Venus++v4603++PostMPTP++Depth18880um++20000131_behavior+ecephys.nwb: OK
+2026-12-13 05:06:34,604 [    INFO] [295/439] sub-Leu/sub-Leu_ses-Leu++l11701++PreMPTP++Depth22300um++19930329_behavior+ecephys.nwb: OK
+2026-12-13 05:06:35,540 [    INFO] [296/439] sub-Leu/sub-Leu_ses-Leu++l6004++PreMPTP++Depth22680um++19920820_behavior+ecephys.nwb: OK
+2026-12-13 05:06:35,872 [    INFO] [297/439] sub-Leu/sub-Leu_ses-Leu++l11601++PreMPTP++Depth22550um++19930325_behavior+ecephys.nwb: OK
+2026-12-13 05:06:36,997 [    INFO] [298/439] sub-Leu/sub-Leu_ses-Leu++l13003++PostMPTP++Depth22650um++19930626_ecephys.nwb: OK
+2026-12-13 05:06:37,324 [    INFO] [299/439] sub-Leu/sub-Leu_ses-Leu++l13701++PostMPTP++Depth20560um++19930812_ecephys.nwb: OK
+2026-12-13 05:06:39,145 [    INFO] [300/439] sub-Leu/sub-Leu_ses-Leu++l13401++PostMPTP++Depth22130um++19930709_ecephys.nwb: OK
+2026-12-13 05:06:39,224 [    INFO] [301/439] sub-Leu/sub-Leu_ses-Leu++l13702++PostMPTP++Depth20360um++19930812_ecephys.nwb: OK
+2026-12-13 05:06:39,506 [    INFO] [302/439] sub-Leu/sub-Leu_ses-Leu++l7201++PreMPTP++Depth22710um++19921009_behavior+ecephys.nwb: OK
+2026-12-13 05:06:40,040 [    INFO] [303/439] sub-Leu/sub-Leu_ses-Leu++l10901++PreMPTP++Depth22750um++19930316_behavior+ecephys.nwb: OK
+2026-12-13 05:06:40,392 [    INFO] [304/439] sub-Leu/sub-Leu_ses-Leu++l10902++PreMPTP++Depth22310um++19930316_behavior+ecephys.nwb: OK
+2026-12-13 05:06:41,152 [    INFO] [305/439] sub-Leu/sub-Leu_ses-Leu++l12101++PreMPTP++Depth23700um++19930402_behavior+ecephys.nwb: OK
+2026-12-13 05:06:41,622 [    INFO] [306/439] sub-Leu/sub-Leu_ses-Leu++l5401++PreMPTP++Depth22550um++19920813_behavior+ecephys.nwb: OK
+2026-12-13 05:06:42,270 [    INFO] [307/439] sub-Leu/sub-Leu_ses-Leu++l11202++PreMPTP++Depth21050um++19930319_behavior+ecephys.nwb: OK
+2026-12-13 05:06:43,794 [    INFO] [308/439] sub-Leu/sub-Leu_ses-Leu++l5603++PreMPTP++Depth21070um++19920817_behavior+ecephys.nwb: OK
+2026-12-13 05:06:44,521 [    INFO] [309/439] sub-Leu/sub-Leu_ses-Leu++l6702++PreMPTP++Depth21690um++19921004_behavior+ecephys.nwb: OK
+2026-12-13 05:06:45,339 [    INFO] [310/439] sub-Leu/sub-Leu_ses-Leu++l14201++PostMPTP++Depth23260um++19930901_behavior+ecephys.nwb: OK
+2026-12-13 05:06:45,531 [    INFO] [311/439] sub-Leu/sub-Leu_ses-Leu++l10701++PreMPTP++Depth23030um++19930315_behavior+ecephys.nwb: OK
+2026-12-13 05:06:45,746 [    INFO] [312/439] sub-Leu/sub-Leu_ses-Leu++l7103++PreMPTP++Depth22750um++19921008_behavior+ecephys.nwb: OK
+2026-12-13 05:06:46,312 [    INFO] [313/439] sub-Leu/sub-Leu_ses-Leu++l16101++PostMPTP++Depth23070um++19931125_behavior+ecephys.nwb: OK
+2026-12-13 05:06:46,653 [    INFO] [314/439] sub-Leu/sub-Leu_ses-Leu++l14102++PostMPTP++Depth23130um++19930831_behavior+ecephys.nwb: OK
+2026-12-13 05:06:47,288 [    INFO] [315/439] sub-Leu/sub-Leu_ses-Leu++l10003++PreMPTP++Depth23680um++19930123_behavior+ecephys.nwb: OK
+2026-12-13 05:06:48,823 [    INFO] [316/439] sub-Leu/sub-Leu_ses-Leu++l13502++PostMPTP++Depth21120um++19930710_ecephys.nwb: OK
+2026-12-13 05:06:49,612 [    INFO] [317/439] sub-Leu/sub-Leu_ses-Leu++l10603++PreMPTP++Depth22130um++19930313_behavior+ecephys.nwb: OK
+2026-12-13 05:06:50,165 [    INFO] [318/439] sub-Leu/sub-Leu_ses-Leu++l10802++PreMPTP++Depth22750um++19930315_behavior+ecephys.nwb: OK
+2026-12-13 05:06:50,694 [    INFO] [319/439] sub-Leu/sub-Leu_ses-Leu++l7101++PreMPTP++Depth23680um++19921008_behavior+ecephys.nwb: OK
+2026-12-13 05:06:50,788 [    INFO] [320/439] sub-Leu/sub-Leu_ses-Leu++l6003++PreMPTP++Depth22330um++19920820_behavior+ecephys.nwb: OK
+2026-12-13 05:06:51,095 [    INFO] [321/439] sub-Leu/sub-Leu_ses-Leu++l7301++PreMPTP++Depth22660um++19921011_behavior+ecephys.nwb: OK
+2026-12-13 05:06:51,718 [    INFO] [322/439] sub-Leu/sub-Leu_ses-Leu++l10101++PreMPTP++Depth24200um++19930124_behavior+ecephys.nwb: OK
+2026-12-13 05:06:51,917 [    INFO] [323/439] sub-Leu/sub-Leu_ses-Leu++l5201++PreMPTP++Depth21710um++19920812_behavior+ecephys.nwb: OK
+2026-12-13 05:06:53,395 [    INFO] [324/439] sub-Leu/sub-Leu_ses-Leu++l9601++PreMPTP++Depth23840um++19930120_behavior+ecephys.nwb: OK
+2026-12-13 05:06:54,861 [    INFO] [325/439] sub-Leu/sub-Leu_ses-Leu++l13602++PostMPTP++Depth21900um++19930711_ecephys.nwb: OK
+2026-12-13 05:06:54,885 [    INFO] [326/439] sub-Leu/sub-Leu_ses-Leu++l12701++PostMPTP++Depth23150um++19930612_behavior+ecephys.nwb: OK
+2026-12-13 05:06:55,290 [    INFO] [327/439] sub-Leu/sub-Leu_ses-Leu++l6102++PreMPTP++Depth22920um++19920821_behavior+ecephys.nwb: OK
+2026-12-13 05:06:56,090 [    INFO] [328/439] sub-Leu/sub-Leu_ses-Leu++l10601++PreMPTP++Depth22990um++19930313_behavior+ecephys.nwb: OK
+2026-12-13 05:06:56,644 [    INFO] [329/439] sub-Leu/sub-Leu_ses-Leu++l9103++PreMPTP++Depth23710um++19930114_behavior+ecephys.nwb: OK
+2026-12-13 05:06:56,659 [    INFO] [330/439] sub-Leu/sub-Leu_ses-Leu++l11501++PreMPTP++Depth21510um++19930324_behavior+ecephys.nwb: OK
+2026-12-13 05:06:57,241 [    INFO] [331/439] sub-Leu/sub-Leu_ses-Leu++l5001++PreMPTP++Depth23360um++19920810_behavior+ecephys.nwb: OK
+2026-12-13 05:06:58,205 [    INFO] [332/439] sub-Leu/sub-Leu_ses-Leu++l5002++PreMPTP++Depth23170um++19920810_behavior+ecephys.nwb: OK
+2026-12-13 05:06:59,627 [    INFO] [333/439] sub-Leu/sub-Leu_ses-Leu++l12403++PreMPTP++Depth23000um++19930405_behavior+ecephys.nwb: OK
+2026-12-13 05:06:59,739 [    INFO] [334/439] sub-Leu/sub-Leu_ses-Leu++l9602++PreMPTP++Depth23130um++19930120_behavior+ecephys.nwb: OK
+2026-12-13 05:07:00,291 [    INFO] [335/439] sub-Leu/sub-Leu_ses-Leu++l14803++PostMPTP++Depth23800um++19930911_behavior+ecephys.nwb: OK
+2026-12-13 05:07:01,552 [    INFO] [336/439] sub-Leu/sub-Leu_ses-Leu++l6001++PreMPTP++Depth24180um++19920820_behavior+ecephys.nwb: OK
+2026-12-13 05:07:01,582 [    INFO] [337/439] sub-Leu/sub-Leu_ses-Leu++l13501++PostMPTP++Depth21200um++19930710_ecephys.nwb: OK
+2026-12-13 05:07:01,606 [    INFO] [338/439] sub-Leu/sub-Leu_ses-Leu++l5601++PreMPTP++Depth25240um++19920817_behavior+ecephys.nwb: OK
+2026-12-13 05:07:02,437 [    INFO] [339/439] sub-Leu/sub-Leu_ses-Leu++l9901++PreMPTP++Depth23580um++19930122_behavior+ecephys.nwb: OK
+2026-12-13 05:07:02,870 [    INFO] [340/439] sub-Leu/sub-Leu_ses-Leu++l6801++PreMPTP++Depth23660um++19921005_behavior+ecephys.nwb: OK
+2026-12-13 05:07:04,960 [    INFO] [341/439] sub-Leu/sub-Leu_ses-Leu++l12203++PreMPTP++Depth22000um++19930403_behavior+ecephys.nwb: OK
+2026-12-13 05:07:05,402 [    INFO] [342/439] sub-Leu/sub-Leu_ses-Leu++l7001++PreMPTP++Depth21780um++19921007_behavior+ecephys.nwb: OK
+2026-12-13 05:07:05,533 [    INFO] [343/439] sub-Leu/sub-Leu_ses-Leu++l16302++PostMPTP++Depth23400um++19931129_behavior+ecephys.nwb: OK
+2026-12-13 05:07:06,591 [    INFO] [344/439] sub-Leu/sub-Leu_ses-Leu++l9802++PreMPTP++Depth22870um++19930121_behavior+ecephys.nwb: OK
+2026-12-13 05:07:06,644 [    INFO] [345/439] sub-Leu/sub-Leu_ses-Leu++l11801++PreMPTP++Depth22770um++19930330_behavior+ecephys.nwb: OK
+2026-12-13 05:07:06,656 [    INFO] [346/439] sub-Leu/sub-Leu_ses-Leu++l16501++PostMPTP++Depth25000um++19931201_behavior+ecephys.nwb: OK
+2026-12-13 05:07:07,262 [    INFO] [347/439] sub-Leu/sub-Leu_ses-Leu++l11603++PreMPTP++Depth21780um++19930325_behavior+ecephys.nwb: OK
+2026-12-13 05:07:07,363 [    INFO] [348/439] sub-Leu/sub-Leu_ses-Leu++l12003++PreMPTP++Depth22800um++19930401_behavior+ecephys.nwb: OK
+2026-12-13 05:07:10,250 [    INFO] [349/439] sub-Leu/sub-Leu_ses-Leu++l7603++PreMPTP++Depth21360um++19921014_behavior+ecephys.nwb: OK
+2026-12-13 05:07:10,607 [    INFO] [350/439] sub-Leu/sub-Leu_ses-Leu++l16403++PostMPTP++Depth26400um++19931130_behavior+ecephys.nwb: OK
+2026-12-13 05:07:10,804 [    INFO] [351/439] sub-Leu/sub-Leu_ses-Leu++l16301++PostMPTP++Depth23000um++19931129_behavior+ecephys.nwb: OK
+2026-12-13 05:07:11,462 [    INFO] [352/439] sub-Leu/sub-Leu_ses-Leu++l14501++PostMPTP++Depth22500um++19930903_behavior+ecephys.nwb: OK
+2026-12-13 05:07:12,051 [    INFO] [353/439] sub-Leu/sub-Leu_ses-Leu++l13902++PostMPTP++Depth23870um++19930817_ecephys.nwb: OK
+2026-12-13 05:07:12,235 [    INFO] [354/439] sub-Leu/sub-Leu_ses-Leu++l12601++PreMPTP++Depth24000um++19930407_behavior+ecephys.nwb: OK
+2026-12-13 05:07:12,596 [    INFO] [355/439] sub-Leu/sub-Leu_ses-Leu++l11401++PreMPTP++Depth21130um++19930323_behavior+ecephys.nwb: OK
+2026-12-13 05:07:13,093 [    INFO] [356/439] sub-Leu/sub-Leu_ses-Leu++l16201++PostMPTP++Depth22950um++19931126_behavior+ecephys.nwb: OK
+2026-12-13 05:07:15,361 [    INFO] [357/439] sub-Leu/sub-Leu_ses-Leu++l10001++PreMPTP++Depth25700um++19930123_behavior+ecephys.nwb: OK
+2026-12-13 05:07:15,736 [    INFO] [358/439] sub-Leu/sub-Leu_ses-Leu++l5701++PreMPTP++Depth21750um++19920818_behavior+ecephys.nwb: OK
+2026-12-13 05:07:15,974 [    INFO] [359/439] sub-Leu/sub-Leu_ses-Leu++l15001++PostMPTP++Depth22240um++19930914_behavior+ecephys.nwb: OK
+2026-12-13 05:07:16,338 [    INFO] [360/439] sub-Leu/sub-Leu_ses-Leu++l7401++PreMPTP++Depth24760um++19921012_behavior+ecephys.nwb: OK
+2026-12-13 05:07:16,819 [    INFO] [361/439] sub-Leu/sub-Leu_ses-Leu++l7601++PreMPTP++Depth25200um++19921014_behavior+ecephys.nwb: OK
+2026-12-13 05:07:17,149 [    INFO] [362/439] sub-Leu/sub-Leu_ses-Leu++l6101++PreMPTP++Depth22630um++19920821_behavior+ecephys.nwb: OK
+2026-12-13 05:07:17,244 [    INFO] [363/439] sub-Leu/sub-Leu_ses-Leu++l5102++PreMPTP++Depth22400um++19920811_behavior+ecephys.nwb: OK
+2026-12-13 05:07:17,570 [    INFO] [364/439] sub-Leu/sub-Leu_ses-Leu++l14802++PostMPTP++Depth23500um++19930911_behavior+ecephys.nwb: OK
+2026-12-13 05:07:20,544 [    INFO] [365/439] sub-Leu/sub-Leu_ses-Leu++l14601++PostMPTP++Depth23260um++19930909_behavior+ecephys.nwb: OK
+2026-12-13 05:07:21,176 [    INFO] [366/439] sub-Leu/sub-Leu_ses-Leu++l7202++PreMPTP++Depth22830um++19921009_behavior+ecephys.nwb: OK
+2026-12-13 05:07:21,363 [    INFO] [367/439] sub-Leu/sub-Leu_ses-Leu++l5602++PreMPTP++Depth21020um++19920817_behavior+ecephys.nwb: OK
+2026-12-13 05:07:21,485 [    INFO] [368/439] sub-Leu/sub-Leu_ses-Leu++l12103++PreMPTP++Depth23920um++19930402_behavior+ecephys.nwb: OK
+2026-12-13 05:07:21,596 [    INFO] [369/439] sub-Leu/sub-Leu_ses-Leu++l15701++PostMPTP++Depth22450um++19931121_behavior+ecephys.nwb: OK
+2026-12-13 05:07:22,002 [    INFO] [370/439] sub-Leu/sub-Leu_ses-Leu++l12001++PreMPTP++Depth22520um++19930401_behavior+ecephys.nwb: OK
+2026-12-13 05:07:22,171 [    INFO] [371/439] sub-Leu/sub-Leu_ses-Leu++l14002++PostMPTP++Depth23240um++19930830_behavior+ecephys.nwb: OK
+2026-12-13 05:07:22,726 [    INFO] [372/439] sub-Leu/sub-Leu_ses-Leu++l15702++PostMPTP++Depth23600um++19931121_behavior+ecephys.nwb: OK
+2026-12-13 05:07:25,514 [    INFO] [373/439] sub-Leu/sub-Leu_ses-Leu++l6201++PreMPTP++Depth23000um++19920930_behavior+ecephys.nwb: OK
+2026-12-13 05:07:25,987 [    INFO] [374/439] sub-Leu/sub-Leu_ses-Leu++l7504++PreMPTP++Depth23240um++19921013_behavior+ecephys.nwb: OK
+2026-12-13 05:07:26,561 [    INFO] [375/439] sub-Leu/sub-Leu_ses-Leu++l9101++PreMPTP++Depth22920um++19930114_behavior+ecephys.nwb: OK
+2026-12-13 05:07:26,926 [    INFO] [376/439] sub-Leu/sub-Leu_ses-Leu++l14001++PostMPTP++Depth22890um++19930830_behavior+ecephys.nwb: OK
+2026-12-13 05:07:27,023 [    INFO] [377/439] sub-Leu/sub-Leu_ses-Leu++l11902++PreMPTP++Depth22100um++19930331_behavior+ecephys.nwb: OK
+2026-12-13 05:07:27,431 [    INFO] [378/439] sub-Leu/sub-Leu_ses-Leu++l5502++PreMPTP++Depth24200um++19920814_behavior+ecephys.nwb: OK
+2026-12-13 05:07:27,901 [    INFO] [379/439] sub-Leu/sub-Leu_ses-Leu++l6002++PreMPTP++Depth22120um++19920820_behavior+ecephys.nwb: OK
+2026-12-13 05:07:28,341 [    INFO] [380/439] sub-Leu/sub-Leu_ses-Leu++l11201++PreMPTP++Depth23130um++19930319_behavior+ecephys.nwb: OK
+2026-12-13 05:07:30,606 [    INFO] [381/439] sub-Leu/sub-Leu_ses-Leu++l13202++PostMPTP++Depth22600um++19930708_ecephys.nwb: OK
+2026-12-13 05:07:30,751 [    INFO] [382/439] sub-Leu/sub-Leu_ses-Leu++l12402++PreMPTP++Depth22700um++19930405_behavior+ecephys.nwb: OK
+2026-12-13 05:07:31,639 [    INFO] [383/439] sub-Leu/sub-Leu_ses-Leu++l10103++PreMPTP++Depth22900um++19930124_behavior+ecephys.nwb: OK
+2026-12-13 05:07:31,916 [    INFO] [384/439] sub-Leu/sub-Leu_ses-Leu++l16103++PostMPTP++Depth22880um++19931125_behavior+ecephys.nwb: OK
+2026-12-13 05:07:32,087 [    INFO] [385/439] sub-Leu/sub-Leu_ses-Leu++l14103++PostMPTP++Depth23340um++19930831_behavior+ecephys.nwb: OK
+2026-12-13 05:07:32,375 [    INFO] [386/439] sub-Leu/sub-Leu_ses-Leu++l11001++PreMPTP++Depth21850um++19930317_behavior+ecephys.nwb: OK
+2026-12-13 05:07:33,120 [    INFO] [387/439] sub-Leu/sub-Leu_ses-Leu++l4701++PreMPTP++Depth22360um++19920806_behavior+ecephys.nwb: OK
+2026-12-13 05:07:33,221 [    INFO] [388/439] sub-Leu/sub-Leu_ses-Leu++l16102++PostMPTP++Depth23360um++19931125_behavior+ecephys.nwb: OK
+2026-12-13 05:07:35,630 [    INFO] [389/439] sub-Leu/sub-Leu_ses-Leu++l12202++PreMPTP++Depth21400um++19930403_behavior+ecephys.nwb: OK
+2026-12-13 05:07:36,212 [    INFO] [390/439] sub-Leu/sub-Leu_ses-Leu++l12004++PreMPTP++Depth23200um++19930401_behavior+ecephys.nwb: OK
+2026-12-13 05:07:36,768 [    INFO] [391/439] sub-Leu/sub-Leu_ses-Leu++l7602++PreMPTP++Depth21040um++19921014_behavior+ecephys.nwb: OK
+2026-12-13 05:07:37,506 [    INFO] [392/439] sub-Leu/sub-Leu_ses-Leu++l15901++PostMPTP++Depth23800um++19931123_behavior+ecephys.nwb: OK
+2026-12-13 05:07:37,569 [    INFO] [393/439] sub-Leu/sub-Leu_ses-Leu++l9301++PreMPTP++Depth25100um++19930117_behavior+ecephys.nwb: OK
+2026-12-13 05:07:37,643 [    INFO] [394/439] sub-Leu/sub-Leu_ses-Leu++l8701++PreMPTP++Depth21940um++19921213_behavior+ecephys.nwb: OK
+2026-12-13 05:07:38,532 [    INFO] [395/439] sub-Leu/sub-Leu_ses-Leu++l9001++PreMPTP++Depth23000um++19930113_behavior+ecephys.nwb: OK
+2026-12-13 05:07:38,594 [    INFO] [396/439] sub-Leu/sub-Leu_ses-Leu++l9204++PreMPTP++Depth24860um++19930116_behavior+ecephys.nwb: OK
+2026-12-13 05:07:40,103 [    INFO] [397/439] sub-Leu/sub-Leu_ses-Leu++l13002++PostMPTP++Depth21620um++19930626_ecephys.nwb: OK
+2026-12-13 05:07:41,054 [    INFO] [398/439] sub-Leu/sub-Leu_ses-Leu++l9803++PreMPTP++Depth23390um++19930121_behavior+ecephys.nwb: OK
+2026-12-13 05:07:41,449 [    INFO] [399/439] sub-Leu/sub-Leu_ses-Leu++l6601++PreMPTP++Depth20680um++19921002_behavior+ecephys.nwb: OK
+2026-12-13 05:07:42,267 [    INFO] [400/439] sub-Leu/sub-Leu_ses-Leu++l13901++PostMPTP++Depth22890um++19930817_ecephys.nwb: OK
+2026-12-13 05:07:42,340 [    INFO] [401/439] sub-Leu/sub-Leu_ses-Leu++l14801++PostMPTP++Depth22800um++19930911_behavior+ecephys.nwb: OK
+2026-12-13 05:07:43,161 [    INFO] [402/439] sub-Leu/sub-Leu_ses-Leu++l5501++PreMPTP++Depth25310um++19920814_behavior+ecephys.nwb: OK
+2026-12-13 05:07:43,800 [    INFO] [403/439] sub-Leu/sub-Leu_ses-Leu++l11101++PreMPTP++Depth22000um++19930318_behavior+ecephys.nwb: OK
+2026-12-13 05:07:44,160 [    INFO] [404/439] sub-Leu/sub-Leu_ses-Leu++l15703++PostMPTP++Depth24550um++19931121_behavior+ecephys.nwb: OK
+2026-12-13 05:07:44,988 [    INFO] [405/439] sub-Leu/sub-Leu_ses-Leu++l16001++PostMPTP++Depth23900um++19931123_behavior+ecephys.nwb: OK
+2026-12-13 05:07:45,981 [    INFO] [406/439] sub-Leu/sub-Leu_ses-Leu++l15602++PostMPTP++Depth22930um++19931119_behavior+ecephys.nwb: OK
+2026-12-13 05:07:46,250 [    INFO] [407/439] sub-Leu/sub-Leu_ses-Leu++l16401++PostMPTP++Depth23400um++19931130_behavior+ecephys.nwb: OK
+2026-12-13 05:07:46,891 [    INFO] [408/439] sub-Leu/sub-Leu_ses-Leu++l11903++PreMPTP++Depth21920um++19930331_behavior+ecephys.nwb: OK
+2026-12-13 05:07:47,397 [    INFO] [409/439] sub-Leu/sub-Leu_ses-Leu++l12602++PreMPTP++Depth22330um++19930407_behavior+ecephys.nwb: OK
+2026-12-13 05:07:48,381 [    INFO] [410/439] sub-Leu/sub-Leu_ses-Leu++l15601++PostMPTP++Depth22730um++19931119_behavior+ecephys.nwb: OK
+2026-12-13 05:07:49,091 [    INFO] [411/439] sub-Leu/sub-Leu_ses-Leu++l13201++PostMPTP++Depth22660um++19930708_ecephys.nwb: OK
+2026-12-13 05:07:49,719 [    INFO] [412/439] sub-Leu/sub-Leu_ses-Leu++l5101++PreMPTP++Depth23210um++19920811_behavior+ecephys.nwb: OK
+2026-12-13 05:07:50,013 [    INFO] [413/439] sub-Leu/sub-Leu_ses-Leu++l14701++PostMPTP++Depth23670um++19930910_behavior+ecephys.nwb: OK
+2026-12-13 05:07:51,116 [    INFO] [414/439] sub-Leu/sub-Leu_ses-Leu++l16002++PostMPTP++Depth24070um++19931123_behavior+ecephys.nwb: OK
+2026-12-13 05:07:51,476 [    INFO] [415/439] sub-Leu/sub-Leu_ses-Leu++l14101++PostMPTP++Depth23270um++19930831_behavior+ecephys.nwb: OK
+2026-12-13 05:07:52,270 [    INFO] [416/439] sub-Leu/sub-Leu_ses-Leu++l16402++PostMPTP++Depth23600um++19931130_behavior+ecephys.nwb: OK
+2026-12-13 05:07:52,436 [    INFO] [417/439] sub-Leu/sub-Leu_ses-Leu++l14804++PostMPTP++Depth23820um++19930911_behavior+ecephys.nwb: OK
+2026-12-13 05:07:53,166 [    INFO] [418/439] sub-Leu/sub-Leu_ses-Leu++l13103++PostMPTP++Depth23000um++19930627_ecephys.nwb: OK
+2026-12-13 05:07:53,905 [    INFO] [419/439] sub-Leu/sub-Leu_ses-Leu++l12401++PreMPTP++Depth23600um++19930405_behavior+ecephys.nwb: OK
+2026-12-13 05:07:55,067 [    INFO] [420/439] sub-Leu/sub-Leu_ses-Leu++l15801++PostMPTP++Depth23700um++19931122_behavior+ecephys.nwb: OK
+2026-12-13 05:07:55,947 [    INFO] [421/439] sub-Leu/sub-Leu_ses-Leu++l13801++PostMPTP++Depth22500um++19930816_ecephys.nwb: OK
+2026-12-13 05:07:56,239 [    INFO] [422/439] sub-Leu/sub-Leu_ses-Leu++l11702++PreMPTP++Depth22000um++19930329_behavior+ecephys.nwb: OK
+2026-12-13 05:07:56,463 [    INFO] [423/439] sub-Leu/sub-Leu_ses-Leu++l7505++PreMPTP++Depth23470um++19921013_behavior+ecephys.nwb: OK
+2026-12-13 05:07:56,800 [    INFO] [424/439] sub-Leu/sub-Leu_ses-Leu++l9002++PreMPTP++Depth21670um++19930113_behavior+ecephys.nwb: OK
+2026-12-13 05:07:57,712 [    INFO] [425/439] sub-Leu/sub-Leu_ses-Leu++l11402++PreMPTP++Depth21430um++19930323_behavior+ecephys.nwb: OK
+2026-12-13 05:07:58,508 [    INFO] [426/439] sub-Leu/sub-Leu_ses-Leu++l11901++PreMPTP++Depth21870um++19930331_behavior+ecephys.nwb: OK
+2026-12-13 05:07:59,047 [    INFO] [427/439] sub-Leu/sub-Leu_ses-Leu++l14602++PostMPTP++Depth23600um++19930909_behavior+ecephys.nwb: OK
+2026-12-13 05:07:59,668 [    INFO] [428/439] sub-Leu/sub-Leu_ses-Leu++l4702++PreMPTP++Depth23540um++19920806_behavior+ecephys.nwb: OK
+2026-12-13 05:08:00,581 [    INFO] [429/439] sub-Leu/sub-Leu_ses-Leu++l12501++PreMPTP++Depth23460um++19930406_behavior+ecephys.nwb: OK
+2026-12-13 05:08:01,207 [    INFO] [430/439] sub-Leu/sub-Leu_ses-Leu++l6703++PreMPTP++Depth22060um++19921004_behavior+ecephys.nwb: OK
+2026-12-13 05:08:01,588 [    INFO] [431/439] sub-Leu/sub-Leu_ses-Leu++l10002++PreMPTP++Depth23080um++19930123_behavior+ecephys.nwb: OK
+2026-12-13 05:08:01,894 [    INFO] [432/439] sub-Leu/sub-Leu_ses-Leu++l11802++PreMPTP++Depth21800um++19930330_behavior+ecephys.nwb: OK
+2026-12-13 05:08:02,779 [    INFO] [433/439] sub-Leu/sub-Leu_ses-Leu++l10501++PreMPTP++Depth24700um++19930312_behavior+ecephys.nwb: OK
+2026-12-13 05:08:03,590 [    INFO] [434/439] sub-Leu/sub-Leu_ses-Leu++l6802++PreMPTP++Depth23510um++19921005_behavior+ecephys.nwb: OK
+2026-12-13 05:08:03,756 [    INFO] [435/439] sub-Leu/sub-Leu_ses-Leu++l10102++PreMPTP++Depth22000um++19930124_behavior+ecephys.nwb: OK
+2026-12-13 05:08:04,521 [    INFO] [436/439] sub-Leu/sub-Leu_ses-Leu++l7501++PreMPTP++Depth25910um++19921013_behavior+ecephys.nwb: OK
+2026-12-13 05:08:04,529 [    INFO] [437/439] sub-Leu/sub-Leu_ses-Leu++l7102++PreMPTP++Depth22590um++19921008_behavior+ecephys.nwb: OK
+2026-12-13 05:08:05,003 [    INFO] [438/439] sub-Leu/sub-Leu_ses-Leu++l13301++PostMPTP++Depth21790um++19930709_ecephys.nwb: OK
+2026-12-13 05:08:05,157 [    INFO] [439/439] sub-Leu/sub-Leu_ses-Leu++l12002++PreMPTP++Depth22400um++19930401_behavior+ecephys.nwb: OK
+2026-12-13 05:08:06,319 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 439
+By severity:
+  INFO: 439
+By validator:
+  dandi: 439
+By standard:
+  DANDI-LAYOUT: 439
+2026-12-13 05:08:06,320 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.02.56Z-4120.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-13 05:08:06,889 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.08.06Z-98591.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001636/001636/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001636/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T05:08:07+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001636 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001636 --output ./derivatives bash './code/run.sh' '.' '001636' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001636/draft/dandiset.yaml?versionId=GmH4M15l3LANeCGVUdeYGjIGpZAgyTcd'
+Log files location: ./logs/duct_
+Wall Clock Time: 316.195 sec
+Memory Peak Usage (RSS): 2.8 GB
+Memory Average Usage (RSS): 2.5 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 438.4 GB
+Memory Peak Percentage: 16.40%
+Memory Average Percentage: 14.67%
+CPU Peak Usage: 479.40%
+Average CPU Usage: 309.88%
+
